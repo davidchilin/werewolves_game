@@ -1,4 +1,4 @@
-<p>werewolves_game will run a werewolves_game site right on your device where other players on the same WIFI can connect (no internet needed). The App will give you the webaddress (http, not https) were the game is running. First person to join the game site (code: "W") will be administrator and control the game settings (which roles to include, timers, etc.)</p>
+<p>werewolves_game will run a werewolves_game site right on your device where other players on the same WIFI can connect (no internet needed). The App will give you the webaddress (http, not https) were the game is running. First person to join the game site (code: "W") or Player using Admin Code ("BLM") will be administrator and control the game settings (which roles to include, timers, etc.)</p>
 
 <p>Best of all, the app acts as the automated game engine, meaning <b>no human Narrator is needed</b>. Everyone gets to play!</p>
 

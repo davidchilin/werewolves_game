@@ -1,4 +1,4 @@
-<p>werewolves_game apk ejecutará un sitio de werewolves_game directamente en tu dispositivo donde otros jugadores en la misma red WIFI pueden conectarse (no se necesita internet). El Apk te dará la dirección web (http, no https) donde se encuentra el juego. La primera persona en unirse (codigo: "W") al juego será administrador y controlará los ajustes del juego (qué roles incluir, reloj, etc.)</p>
+<p>werewolves_game apk ejecutará un sitio de werewolves_game directamente en tu dispositivo donde otros jugadores en la misma red WIFI pueden conectarse (no se necesita internet). El Apk te dará la dirección web (http, no https) donde se encuentra el juego. La primera persona en unirse (codigo: "W") al juego o El jugador que uso el codigo administrativo ("BLM") será administrador y controlará los ajustes del juego (qué roles incluir, reloj, etc.)</p>
 
 <p>Lo mejor de todo es que la aplicación automiza el juego, lo que significa que no se necesita un narrador humano. ¡Todos pueden jugar!</p>
 

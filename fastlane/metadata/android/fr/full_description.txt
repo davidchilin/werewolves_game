@@ -1,0 +1,19 @@
+<p>werewolves_game exécutera un site pour le jeu du loup-garou directement sur votre appareil, auquel d'autres joueurs connectés au même réseau Wi-Fi peuvent se joindre (aucune connexion Internet requise)[cite: 4]. L'application vous fournira l'adresse web (http, non https) où le jeu est hébergé[cite: 4]. La première personne à rejoindre le salon de jeu (code : "W") ou le joueur utilisant le code Administrateur ("BLM") sera l'administrateur et contrôlera les paramètres du jeu (choix des rôles, minuteries, etc.)[cite: 4].</p>
+
+<p>Cerise sur le gâteau, l'application sert de moteur de jeu automatisé, ce qui signifie qu'<b>aucun maître du jeu humain n'est nécessaire</b>[cite: 4]. Tout le monde peut jouer[cite: 4] !</p>
+
+<p><b>Comment installer et jouer :</b><br>
+Téléchargez l'APK, il est conçu pour les appareils arm64 v8a (consultez GitHub pour les versions Linux x86 et arm v7)[cite: 4]. L'APK vous demandera si vous êtes sûr de vouloir l'installer, validez par Oui (les informations du jeu et tout le code source sont disponibles sur le dépôt, et l'APK est généré automatiquement sur GitHub via GitHub Actions)[cite: 4]. Lors du premier lancement de l'APK, l'application vous demandera l'autorisation de s'exécuter en arrière-plan pendant l'utilisation, acceptez (sinon le serveur de jeu ne répondra plus lorsqu'il sera en arrière-plan)[cite: 4]. Vous pouvez choisir n'importe quel port, la valeur par défaut est 5000 (recommandé &gt;= 5000)[cite: 4]. Le serveur APK vous fournira l'adresse web du jeu ainsi qu'un code QR[cite: 4], par exemple http://192.168.1.5:5000, qu'il vous suffira de saisir ou de copier-coller dans un navigateur web[cite: 4]. La première personne à rejoindre le salon sera l'administrateur, le mot de passe initial est "w" OU l'administrateur peut utiliser le code administrateur initial "BLM"[cite: 4]. Il vous faut au moins 4 joueurs (7+ est idéal) pour activer le bouton "Lancer la partie"[cite: 4]. Une fois la partie lancée, le système attribue secrètement les rôles et alterne automatiquement entre les phases de "Nuit" et de "Jour", en gérant pour vous toute la logique complexe de mort, de vote et de victoire[cite: 4]. Il est recommandé de <i>désactiver les minuteries</i> lors de la première partie et de laisser l'administrateur <i>avancer les phases</i> manuellement[cite: 4]. Amusez-vous bien !</p>
+
+<p><b>Fonctionnalités principales :</b></p>
+<ul>
+    <li><b>Boucle de jeu automatisée :</b> Le serveur gère toutes les phases, les actions nocturnes et les vérifications de victoire (victoire des Villageois, des Loups ou victoires Solo)[cite: 4].</li>
+    <li><b>📱 Mode Passe-Pass-le-téléphone :</b> Vous n'avez qu'un seul appareil ? Jouez en passant un unique téléphone autour de la table grâce à une interface sécurisée qui invite les joueurs à confirmer leur identité avant d'afficher leur rôle secret[cite: 4].</li>
+    <li><b>👻 Mode Fantôme :</b> Gardez les joueurs éliminés impliqués ! Les fantômes ont une faible chance de participer lors des phases d'accusation et de vote de lynchage[cite: 4].</li>
+    <li><b>🎭 24 rôles uniques :</b> Jouez avec des rôles complexes comme le Loup-Garou Alpha, la Prostituée, l'Avocat et le Tueur en série[cite: 4].</li>
+    <li><b>🏆 Conditions de victoire solo :</b> Les rôles neutres comme le Monstre, L'Idiot ou le Villageois Démence peuvent remporter la partie seuls, en ignorant les alliances traditionnelles[cite: 4].</li>
+    <li><b>🌍 Plusieurs langues :</b> Jouez une même partie avec l'interface traduite simultanément dans plusieurs langues[cite: 4].</li>
+    <li><b>Contrôles d'administration complets :</b> L'administrateur du salon peut ajuster la durée des minuteries, exclure des joueurs et modifier les règles à la volée[cite: 4].</li>
+</ul>
+
+<p>Rassemblez vos amis, connectez-vous au même réseau Wi-Fi et découvrez qui parmi vous est un loup-garou !</p>

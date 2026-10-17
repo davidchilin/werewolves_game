@@ -13,9 +13,9 @@ android {
         applicationId = "io.github.davidchilin.werewolves_game"
         minSdk = 24
         targetSdk = 34
-        versionCode = 4
-        versionName = System.getenv("VERSION_NAME") ?: "4"
-        resConfigs("en", "es", "de", "zh")
+        versionCode = 5
+        versionName = System.getenv("VERSION_NAME") ?: "5"
+        resConfigs("en", "es", "de", "zh", "pt", "fr")
 
         ndk {
             // Python 3.8 supports ALL of these, so this will work on old and new phones

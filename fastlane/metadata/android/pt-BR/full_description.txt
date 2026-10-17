@@ -1,0 +1,19 @@
+<p>O aplicativo werewolves_game executará um site do jogo diretamente no seu dispositivo, onde outros jogadores na mesma rede Wi-Fi podem se conectar (sem necessidade de internet). O aplicativo fornecerá o endereço web (http, não https) onde o jogo está sendo executado. A primeira pessoa a entrar no site do jogo (código: "W") ou o jogador que usar o Código de Admin ("BLM") será o administrador e controlará as configurações do jogo (quais papéis incluir, temporizadores, etc.).</p>
+
+<p>O melhor de tudo é que o aplicativo atua como o motor automatizado do jogo, o que significa que <b>nenhum Narrador humano é necessário</b>. Todo mundo joga!</p>
+
+<p><b>Como Instalar e Jogar:</b><br>
+Baixe o APK, ele é destinado apenas para dispositivos arm64 v8a (consulte o Github para as versões Linux x86 e arm v7). O APK perguntará se você tem certeza sobre a instalação, selecione Sim (as informações do jogo e todo o código fonte estão disponíveis no repositório e o APK é gerado automaticamente no Github via github-actions). Ao executar o APK pela primeira vez, ele perguntará se pode ser executado em segundo plano durante o uso, selecione Sim (caso contrário, o servidor do jogo não responderá em segundo plano). Você pode escolher qualquer porta, o padrão é 5000 (recomendado &gt;= 5000). O servidor fornecerá o endereço web do jogo e o código QR, por exemplo http://192.168.1.5:5000; digite ou copie e cole isso em um navegador da web. A primeira pessoa a entrar no lobby do jogo será o administrador; a senha inicial é "w" OU o Admin pode usar o Código de Admin Inicial "BLM". É necessário ter pelo menos 4 jogadores (7+ é o ideal) para ativar o botão "Iniciar Jogo". Uma vez iniciado, o jogo atribui papéis secretamente e alterna automaticamente entre as fases de "Noite" e "Dia", gerenciando toda a lógica complexa de mortes, votação e condições de vitória para você. Recomendo <i>desativar os temporizadores</i> na primeira partida e pedir para o administrador <i>Avançar Fase</i> manualmente. Divirta-se!</p>
+
+<p><b>Recursos Principais:</b></p>
+<ul>
+    <li><b>Ciclo Automatizado de Jogo:</b> O servidor gerencia todas as fases, ações noturnas e verificações de vitória (vitória dos Aldeões, dos Lobos ou Vitórias Solo).</li>
+    <li><b>📱 Modo Passe e Jogue:</b> Possui apenas um dispositivo? Jogue passando um único celular pela sala com uma interface segura que orienta os jogadores a confirmarem sua identidade antes de verem seu papel secreto.</li>
+    <li><b>👻 Modo Fantasma:</b> Mantenha os jogadores eliminados engajados! Fantasmas têm uma pequena chance de participar durante as fases de acusação e votação de linchamento.</li>
+    <li><b>🎭 24 Papéis Únicos:</b> Jogue com papéis complexos como o Lobisomem Alpha, Prostituta, Advogado e Assassino em Série.</li>
+    <li><b>🏆 Condições de Vitória Solo:</b> Papéis neutros como o Monstro, Tolo ou Aldeão Perturbado podem vencer o jogo sozinhos, ignorando as alianças tradicionais de equipe.</li>
+    <li><b>🌍 Múltiplos Idiomas:</b> Jogue uma partida com a interface traduzida para vários idiomas simultaneamente.</li>
+    <li><b>Controles de Administrador Robustos:</b> O administrador do lobby pode ajustar as durações dos temporizadores, expulsar jogadores e alterar regras do jogo em tempo real.</li>
+</ul>
+
+<p>Reúna seus amigos, conectem-se à mesma rede Wi-Fi e descubram quem entre vocês é um lobisomem!</p>

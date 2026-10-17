@@ -1,5 +1,4 @@
-[🇬🇹 Español](README.es.md) | [🇩🇪 Deutsch](README.de.md) |
-[🇨🇳 中文](README.zh.md)
+[🇬🇹 Español](README.es.md) | [🇩🇪 Deutsch](README.de.md) | [🇨🇳 中文](README.zh.md) | [🇧🇷 Português](README.pt.md) | [🇫🇷 Français](README.fr.md)
 <a href="https://f-droid.org/packages/io.github.davidchilin.werewolves_game/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" align="right" height=60/></a>
 <a href="https://apt.izzysoft.de/fdroid/index/apk/io.github.davidchilin.werewolves_game?repo=main"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" align="right" height=60/></a>
 <a href="https://github.com/davidchilin/werewolves_game/releases"><img src="https://raw.githubusercontent.com/andOTP/andOTP/master/assets/badges/get-it-on-github.png" alt="Get it on GitHub" align="right" height=60></a>
@@ -11,6 +10,21 @@ languages, and automated vote and death logic.
 [Install Instructions](#setup-and-running-the-project) or Download server app
 for
 [Android(apk) and Linux(x86)](https://github.com/davidchilin/werewolves_game/releases).
+
+## **Table of Contents**
+- [**Description**](#--description--)
+- [**Core Features**](#--core-features--)
+- [**Game Phases**](#--game-phases--)
+- [**Roles**](#--roles--)
+  * [🌻 The Village](#---the-village)
+  * [🐺 The Pack](#---the-pack)
+  * [🎭 Neutral & Solo (Chaos)](#---neutral---solo--chaos-)
+- [**Setup and Running**](#--setup-and-running--)
+  * [Game Configuration (config.py)](#game-configuration--configpy-)
+  * [Add Your Own Roles](#add-your-own-roles)
+  * [Add Localization / Language Translation](#add-localization---language-translation)
+  * [Android App](#android-app)
+  * [License](#license)
 
 ## **Description**
 

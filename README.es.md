@@ -1,4 +1,4 @@
-[🇺🇸 English](README.md) | [🇩🇪 Deutsch](README.de.md) | [🇨🇳 中文](README.zh.md)
+[🇨🇦 English](README.md) | [🇩🇪 Deutsch](README.de.md) | [🇨🇳 中文](README.zh.md) |  [🇧🇷 Português](README.pt.md) | [🇫🇷 Français](README.fr.md)
 <a href="https://f-droid.org/packages/io.github.davidchilin.werewolves_game/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" align="right" height=60/></a>
 <a href="https://apt.izzysoft.de/fdroid/index/apk/io.github.davidchilin.werewolves_game?repo=main"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" align="right" height=60/></a>
 <a href="https://github.com/davidchilin/werewolves_game/releases"><img src="https://raw.githubusercontent.com/andOTP/andOTP/master/assets/badges/get-it-on-github.png" alt="Get it on GitHub" align="right" height=60></a>
@@ -9,6 +9,21 @@ Un juego social de deducción en tiempo real y autoalojado. Construido con Pytho
 [Instrucciones de Instalación](#configuración-y-ejecución) o Descargar la
 applicacion servidor para
 [Linux(x86) y Android(apk)](https://github.com/davidchilin/werewolves_game/releases)
+
+## **Table of Contents**
+- [**Descripción**](#--descripci-n--)
+- [**Características Principales**](#--caracter-sticas-principales--)
+- [**Fases del Juego**](#--fases-del-juego--)
+- [**Roles**](#--roles--)
+  * [🌻 El Pueblo](#---el-pueblo)
+  * [🐺 La Manada](#---la-manada)
+  * [🎭 Neutral y Solitario (Caos)](#---neutral-y-solitario--caos-)
+- [**Configuración y Ejecución**](#--configuraci-n-y-ejecuci-n--)
+  * [Configuración de Juego (config.py)](#configuraci-n-de-juego--configpy-)
+  * [Agrega tus Propios Roles](#agrega-tus-propios-roles)
+  * [Agregar localización / Traducción de Idiomas](#agregar-localizaci-n---traducci-n-de-idiomas)
+  * [Android App](#android-app)
+  * [Licencia](#licencia)
 
 ## **Descripción**
 

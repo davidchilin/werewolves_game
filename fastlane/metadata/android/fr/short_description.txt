@@ -1,0 +1,1 @@
+Serveur multijoueur pour le jeu de société Werewolves. Se joue sur navigateur web en Wi-Fi.

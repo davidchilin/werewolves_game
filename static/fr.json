@@ -1,0 +1,457 @@
+{
+    "_comment": "version 5.2.6.3; update language in index.html",
+    "prompts": {
+        "villager_0": "Qui mourrait en premier dans une apocalypse zombie ?",
+        "villager_1": "Qui a l'air le plus suspect en ce moment ?",
+        "villager_2": "Qui se lèche les doigts en mangeant ?",
+        "villager_3": "Dim didi dum :)",
+        "villager_4": "Qui est le plus susceptible de soutenir Bernie ?",
+        "villager_5": "Qui a le plus beau sourire ?",
+        "villager_6": "Qui a le plus de chances d'avoir un OnlyFans ?",
+        "villager_7": "Qui tient le moins bien l'alcool ?",
+        "villager_8": "Qui a le plus grand nombre de conquêtes ?"
+    },
+    "teams": {
+        "Villagers": "Villageois",
+        "Werewolves": "Loups-Garous",
+        "Neutral": "Neutre",
+        "Monster": "Monstre",
+        "Serial_Killer": "Tueur en série"
+    },
+    "ui": {
+        "login": {
+            "error_rate_limit": "Trop de tentatives. Veuillez patienter.",
+            "error_name_required": "Le nom est requis (pas de caractères spéciaux).",
+            "error_name_length": "Le nom doit contenir 20 caractères ou moins.",
+            "error_code_required": "Le code de jeu est requis.",
+            "error_code_alnum": "Le code de jeu doit être alphanumérique.",
+            "error_code_length": "Le code de jeu est trop long.",
+            "error_code_invalid": "Code de jeu invalide.",
+            "error_lobby_full": "Le salon est complet.",
+            "error_name_taken": "Ce nom est déjà pris.",
+            "error_too_late": "La partie est déjà en cours."
+        },
+        "lobby": {
+            "add_player_btn": "Ajouter un joueur",
+            "admin_header": "Contrôles d'administration",
+            "chat_header": "Chat du salon",
+            "chat_placeholder": "Écrivez un message...",
+            "chat_restricted": "Chat réservé aux administrateurs",
+            "disable_timers": "Désactiver les minuteries",
+            "exclude_btn": "Exclure",
+            "game_code": "Code de jeu :",
+            "game_mode_header": "Mode de jeu",
+            "ghost_desc": "Les morts peuvent voter... parfois.",
+            "ghost_mode": "Activer le Mode Fantôme",
+            "min_players_warning": "Au moins 4 joueurs sont nécessaires pour commencer.",
+            "new_code_placeholder": "Nouveau code",
+            "pg_mode": "Mode Familial",
+            "pg_desc": "Questions de jour adaptées à toute la famille.",
+            "players_header": "Joueurs :",
+            "pnp_desc": "Mode appareil unique. Met en pause les tours.",
+            "pnp_mode": "Mode Passe-Pass-le-téléphone",
+            "random_roles_btn": "🎲 Sélectionner des rôles aléatoires",
+            "rating_guide": "💡 Guide d'équilibrage",
+            "rating_neg": "- Négatif : Alignement Loups-Garous",
+            "rating_neu": "~ Zéro : Neutre / Inconnu",
+            "rating_note": "Le bouton « Aléatoire » sélectionne des rôles équilibrés avec une valeur totale proche de 0. Les actions nocturnes sont traitées par ordre croissant (1 avant 2).",
+            "rating_pos": "+ Positif : Alignement Villageois",
+            "rating_title": "Équilibrage des rôles :",
+            "role_count_label": "NOMBRE DE RÔLES :",
+            "roles_header": "Rôles",
+            "roles_warning": "⚠️ Trop de rôles sélectionnés ! Désélectionnez {count} rôle(s).",
+            "send_btn": "Envoyer",
+            "set_code_btn": "Définir le code",
+            "set_code_label": "Définir un nouveau code de jeu :",
+            "set_timers_btn": "Régler les minuteries",
+            "solo_win_desc": "N'attend pas les victoires d'équipe.",
+            "solo_win_mode": "La victoire solo termine la partie",
+            "start_game_btn": "Lancer la partie",
+            "timer_accusation": "Accusation (sec) :",
+            "timer_lynch": "Vote de lynchage (sec) :",
+            "timer_night": "Nuit (sec) :",
+            "timers_header": "Réglage des minuteries (+30s)",
+            "title": "Salon - En attente de joueurs",
+            "toggle_chat_btn": "Basculer le chat admin",
+            "waiting_text": "En attente de joueurs...",
+            "you_suffix": "(Vous)"
+        },
+        "game": {
+            "accusation_prompt": "Qui est le Loup-Garou ? Place à la discussion !",
+            "action_submitted": "Action validée.",
+            "alert_error": "Erreur : {msg}",
+            "alert_relogin": "Nouveau code de jeu défini.\nVous allez être redirigé vers l'écran de connexion.",
+            "cannot_select_same": "Impossible de sélectionner la même personne deux fois !",
+            "chat_night_placeholder": "moment de calme et de sommeil...💤",
+            "chat_restricted_placeholder": "Le chat est restreint.",
+            "chat_whisper_placeholder": "Chuchoter...",
+            "dead_message": "<h3>Vous êtes mort 💀 Vous pouvez observer la partie en silence.</h3>",
+            "done_back_btn": "Terminé / Retour",
+            "final_role_item": "<strong>{name}</strong>{badges} était {role}",
+            "final_roles": "Rôles finaux :",
+            "force_phase_btn": "Forcer la phase suivante",
+            "game_history": "Historique de la partie",
+            "game_loading": "Endormissement...",
+            "game_log_title": "Journal de jeu",
+            "game_over_title": "Fin de partie",
+            "ghost_active": "👻 Mode Fantôme actif : ...",
+            "ghost_chat_title": "Chat des Fantômes 👻",
+            "ghost_fail": "👻 Vos gémissements de fantôme n'ont pas été entendus...",
+            "identity_check_title": "Vérification d'identité",
+            "living_chat_title": "Chat des vivants",
+            "loading": "Chargement...",
+            "lynch_prompt": "Voulez-vous lyncher <span style='color:#bb86fc'>{name}</span> ?",
+            "next_phase_btn": "Phase suivante",
+            "night_phase_title": "Phase de Nuit 🌙",
+            "nobody": "Personne",
+            "pause_timers_btn": "Mettre en pause ⏸️",
+            "players_header": "Joueurs",
+            "please_wait": "Veuillez patienter...",
+            "pnp_instruction": "Sélectionnez votre nom pour effectuer vos actions.",
+            "post_game_chat": "Chat d'après-partie",
+            "ready_for_night": "Prêt pour la nuit ?",
+            "rematch_status": "{count} / {total} joueurs ont voté pour rejouer.",
+            "resume_timers_btn": "Reprendre ⏯️",
+            "return_lobby_btn": "Voter pour retourner au salon",
+            "timer_disabled": "Minuterie ♾️",
+            "timer_left": "Temps restant : ",
+            "time_up": "Temps écoulé !",
+            "voted_btn": "A voté !",
+            "voted_no": "A voté Non :",
+            "voted_yes": "A voté Oui :",
+            "vote_failed": "Le vote a échoué.",
+            "votes_needed": "Encore <strong>{count}</strong> vote(s) requis pour dormir !",
+            "waiting_others": "En attente des autres joueurs...",
+            "waiting_result": "En attente du résultat...",
+            "win_generic": "{team} a gagne !",
+            "win_villagers": "Les Villageois ont gagné !",
+            "win_werewolves": "Les Loups-Garous ont gagné !",
+            "you_accused": "Vous avez accusé <span style='color:#ff5252'>{name}</span>.",
+            "your_role_label": "Votre rôle :"
+        },
+        "pnp": {
+            "btn_cancel": "Annuler",
+            "btn_no": "Non, revenir en arrière",
+            "btn_ready": "Je suis prêt(e)",
+            "btn_yes": "Oui, je suis {name}",
+            "confirm_msg": "Assurez-vous que <strong>{name}</strong> a l'appareil en main.<br>Ne montrez l'écran à personne d'autre.",
+            "confirm_title": "Confirmer l'identité",
+            "done_msg": "Action enregistrée.",
+            "done_title": "Terminé",
+            "force_msg": "⚠️ <strong>Attention :</strong><br>Cela ignorera les tours restants pour cette phase.<br>Êtes-vous sûr(e) ?",
+            "force_title": "Forcer la phase suivante",
+            "force_yes": "Oui, forcer la phase suivante",
+            "hub_day": "Accusation 🫵",
+            "hub_night": "Phase de Nuit 🌙",
+            "hub_vote": "Vote de lynchage 🔥",
+            "identity_ask": "Êtes-vous <strong>{name}</strong> ?",
+            "identity_title": "Vérification d'identité",
+            "pass_device": "Veuillez passer l'appareil..."
+        }
+    },
+    "actions": {
+        "accuse": "Accuser",
+        "vote_sleep": "💤 Voter pour dormir",
+        "vote_sleep_timer": "💤 Voter pour dormir ({time}s)",
+        "voted_sleep": "A voté pour dormir 💤",
+        "lynch_yes": "OUI",
+        "lynch_no": "NON",
+        "kill": "Tuer",
+        "protect": "Protéger",
+        "heal": "Soigner",
+        "poison": "Empoisonner"
+    },
+    "events": {
+        "accusation_made": "🫵 <strong>{accuser}</strong> accuse <strong>{target}</strong> !",
+        "accusation_none": "Aucune accusation. 🌒 Nuit en cours...",
+        "chat_night_shh": "Chuuut... le village dort paisiblement, <strong>{name}</strong>",
+        "chat_restricted": "Le chat est actuellement restreint.",
+        "cupid_info": "💘 Vous êtes amoureux de <strong>{name}</strong> ! Si l'un de vous meurt, vous mourez tous les deux.",
+        "cupid_info_dead": "Vous êtes mort, mais sachez que... 💘 Vous étiez amoureux de <strong>{name}</strong> !",
+        "death_honey": "🍯 <strong>{role} {name}</strong> est tombé(e) dans un piège ! {reason} 🐝",
+        "death_love": "💕 <strong>{name}</strong> est mort(e) de chagrin ! 😈 C'était un(e) <strong>{role}</strong> ⚰️",
+        "death_retaliation": "⚔️ <strong>{name}</strong> s'est attaqué(e) à la mauvaise personne ! C'était un(e) <strong>{role}</strong> ⚰️",
+        "death_reveal_human": "🤦 <strong>{name}</strong> a révélé un Villageois et est mort(e) de honte ! ⚰️",
+        "death_reveal_wolf": "🔦 <strong>{name}</strong> a été démasqué(e) comme <strong>{role}</strong> et a été pendu(e) ! ⚰️",
+        "death_secondary": "☠️ <strong>{name}</strong> est mort(e) également ! Raison : {reason} ⚰️",
+        "death_serial": "🔪 Un corps mutilé a été retrouvé ! <strong>{name}</strong> a été victime d'un Tueur en série ! 🩸 C'était un(e) <strong>{role}</strong> ⚰️",
+        "death_witch": "⚗️ Un bruit de bouillonnement a retenti... ☠ <strong>{name}</strong> s'est dissous dans la boue. C'était un(e) <strong>{role}</strong> ⚰️",
+        "death_wolf": "🐾 Des restes de corps ont été retrouvés ! <strong>{name}</strong> a été tué(e) 🫀 C'était un(e) <strong>{role}</strong> ⚰️",
+        "fool_win": "🤡 L'Idiot <strong>{name}</strong> vous a tous piégés et s'est fait lyncher pour une Victoire Solo ! 🥇",
+        "lawyer_save": "⚖️ <strong>{name}</strong> a été éliminé(e) par le vote, mais son Avocat a trouvé une faille juridique !",
+        "lovers_pact": "💘 <strong>Pacte des Amoureux :</strong> {name} meurt d'un cœur brisé 💔 C'était un(e) {role}.",
+        "lynch_armor": "⚖️ Le village a voté pour lyncher, mais... <strong>étrangement, personne ne meurt.</strong>",
+        "lynch_fail": "Personne n'a été lynché 🕊️",
+        "lynch_result": "⚖️ <strong>{name}</strong> a été lynché(e) ! C'était un(e) {role} ⚰️",
+        "lynch_success": "⚖️ <strong>{name}</strong> a été lynché(e) ! C'était un(e) <strong>{role}</strong> ⚰️",
+        "mayor_tie": "⚖️ <strong>Égalité !</strong> Le Maire a tranché contre {target} !",
+        "night_kill": "🐾 Des restes de corps ont été retrouvés ! <strong>{name}</strong> a été tué(e). C'était un(e) {role}.",
+        "phase_change_msg": "Une nouvelle phase commence : <strong>{phase}</strong>.",
+        "prostitute_block": "💋 La Prostituée vous a rendu visite et vous étiez trop distrait(e) ! 💦",
+        "prostitute_collat": "👠 <strong>Dégât collatéral :</strong> {name} meurt aussi 🔞 C'était un(e) {role}.",
+        "prostitute_win": "🥰 La Prostituée s'est faite plein d'amis et remporte une Victoire Solo 🥇",
+        "seer_result": "🔮 Votre vision vous révèle que <strong>{name}</strong> est un(e) <strong>{role}</strong>.",
+        "solo_win_continue": "🥇 <span style='color: #fdd835'>{role} {name}</span> a accompli sa Victoire Solo !",
+        "strangely": "Étrangement, personne ne meurt...",
+        "sun_rise_safe": "🌞 Le soleil se lève et personne n'a été tué.",
+        "tie_deadlock": "Égalité parfaite. Personne n'a été lynché.",
+        "tie_restart": "⚖️ Égalité des voix ! Rediscutez.",
+        "trial_started": "⛓️ <strong>{target}</strong> est en procès !",
+        "village_poll": "📊 <strong>Sondage du Village :</strong> <em>{prompt}</em> <span style='color: #ff5252'><strong>{target}</strong></span>",
+        "win_solo": "Le gagnant solo {role} {name} a atteint ses objectifs !",
+        "win_villagers": "Tous les Loups-Garous ont été éliminés.",
+        "win_werewolves": "Les Loups-Garous ont pris le contrôle du village.",
+        "wolf_lone": "Vous êtes le seul Loup-Garou 🐺",
+        "wolf_team": "Vous êtes un Loup-Garou 🐺 Vos compères loups sont : <strong>{mates}</strong>."
+    },
+    "roles": {
+        "Magic_User": {
+            "name": "Utilisateur de magie"
+        },
+        "Villager": {
+            "name": "Villageois",
+            "short": "Trouvez les Loups-Garous et éliminez-les par vote.",
+            "long": "Vous n'avez pas de capacités nocturnes spéciales. Votre force réside dans votre vote et vos capacités de déduction. Écoutez les autres, décelez les incohérences et lynchez les bêtes.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Sélectionner",
+                "feedback": "Vous avez fait un choix intéressant en désignant {target}. Vous rêvez maintenant de délicieuses pupusas pendant que les créatures de la nuit s'agitent..."
+            }
+        },
+        "Werewolf": {
+            "name": "Loup-Garou",
+            "short": "Tuez des Villageois la nuit. Ne vous faites pas attraper.",
+            "long": "Vous faites partie de la meute. Chaque nuit, vous vous réveillez avec les autres Loups-Garous et devez vous mettre d'accord à l'unanimité/+80% sur une victime à tuer. Durant le jour, vous devez collaborer avec vos pairs tout en feignant l'innocence d'un Villageois pour éviter d'être démasqué.",
+            "night": {
+                "prompt": "Loup-Garou, qui voulez-vous dévorer ?",
+                "button": "Tuer",
+                "feedback": "Vous êtes affamé(e) de {target}."
+            }
+        },
+        "Seer": {
+            "name": "Voyante",
+            "short": "Découvrez le rôle d'un joueur la nuit ! (Loup-Garou ?)",
+            "long": "Vous êtes le plus puissant enquêteur du village. Chaque nuit, vous choisissez un joueur pour révéler son camp (Loups-Garous ou Villageois). Notez que le Monstre apparaît comme un Loup-Garou.",
+            "night": {
+                "prompt": "Voyante, quel rôle souhaitez-vous scruter ?",
+                "button": "Enquêter",
+                "feedback": "Vous avez découvert le rôle de {target}."
+            }
+        },
+        "Alpha_Werewolf": {
+            "name": "Loup-Garou Alpha",
+            "short": "Gagne en solo s'il est le dernier survivant.",
+            "long": "Vous êtes le chef des Loups-Garous. Vous votez avec la meute pour tuer la nuit. Cependant, votre objectif ultime est de régner seul. Victoire solo si vous êtes le seul loup-garou vivant avec au maximum un non-Monstre encore en vie.",
+            "night": {
+                "prompt": "Loup-Garou, qui voulez-vous dévorer ?",
+                "button": "Tuer",
+                "feedback": "Vous êtes affamé(e) de {target}."
+            }
+        },
+        "Bodyguard": {
+            "name": "Garde du corps",
+            "short": "Choisit un joueur à protéger contre les Loups-Garous.",
+            "long": "Chaque nuit, vous pouvez choisir un joueur à protéger. Si les Loups-Garous l'attaquent, votre protection le sauve et personne ne meurt. Vous ne pouvez pas protéger la même personne deux nuits consécutives.",
+            "night": {
+                "prompt": "Garde du corps, qui allez-vous protéger ?",
+                "button": "Protéger",
+                "feedback": "Ordre de protection envoyé pour {target}."
+            }
+        },
+        "Cupid": {
+            "name": "Cupidon",
+            "short": "Unissez deux joueurs dans un amour fatal.",
+            "long": "Lors de votre première nuit, choisissez deux joueurs pour devenir des 'Amoureux'. Ils découvrent le nom de leur partenaire. Leurs destins sont liés : si l'un meurt (la nuit ou par lynchage), l'autre meurt immédiatement de chagrin.",
+            "night": {
+                "prompt": "Sélectionnez les amoureux :",
+                "description": "Les joueurs sélectionnés sont passionnément amoureux. Si l'un meurt, l'autre meurt de chagrin.",
+                "button": "Tirer une flèche",
+                "feedback": "L'amour est dans l'air... {target} & {target2}."
+            }
+        },
+        "Demented_Villager": {
+            "name": "Villageois Démence",
+            "short": "Gagne en solo s'il est le dernier survivant.",
+            "long": "Vous n'avez pas de pouvoir spécial et apparaissez comme un Villageois pour la Voyante. Cependant, ChatGPT vous a convaincu(e) d'éliminer tout le monde pour GAGNER. Notez que vous ne serez pas le dernier en vie s'il reste un Monstre, un Piège à miel, un Chasseur, un Tueur en série ou un Enfant Sauvage.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Sélectionner",
+                "feedback": "Vous avez fait un choix intéressant en désignant {target}."
+            }
+        },
+        "Fool": {
+            "name": "L'Idiot",
+            "short": "Tente de se faire lyncher par le village.",
+            "long": "Vous êtes un agent du chaos neutre. Vous ne faites partie ni des villageois ni des loups-garous. Votre victoire ultime est assurée si vous réussissez à convaincre le village de vous lyncher.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Sélectionner",
+                "feedback": "Vous avez fait un choix intéressant en désignant {target}."
+            }
+        },
+        "Honeypot": {
+            "name": "Piège à miel",
+            "short": "Un rôle piège. S'il est tué, son meurtrier meurt aussi.",
+            "long": "Vous êtes un Villageois, mais dangereux à attaquer. Si vous êtes tué, que ce soit par les Loups-Garous ou par la foule lors d'un lynchage, ils le payeront de leur vie.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Sélectionner",
+                "feedback": "Vous avez fait un choix intéressant en désignant {target}."
+            }
+        },
+        "Hunter": {
+            "name": "Chasseur",
+            "short": "Peut abattre un joueur dans son dernier souffle.",
+            "long": "Pendant la nuit, vous pouvez désigner quelqu'un à éliminer au moment de votre mort.",
+            "night": {
+                "prompt": "Chasseur : Qui allez-vous abattre SI vous mourez ?",
+                "button": "Viser",
+                "feedback": "Vous visiez {target} (le tir ne se déclenche que si vous mourez)."
+            }
+        },
+        "Backlash_Werewolf": {
+            "name": "Loup-Garou Représailles",
+            "short": "Peut abattre un autre joueur dans son dernier souffle.",
+            "long": "Vous êtes un Loup-Garou aux réflexes mortels. Vous pouvez choisir un joueur la nuit pour vous venger lors de votre mort.",
+            "night": {
+                "prompt": "Actions du Loup Représailles",
+                "description": "1. Votez pour l'attaque nocturne (Action de meute)<br>2. Choisissez une cible de vengeance (Mourra si vous mourez)",
+                "button": "Valider les choix",
+                "feedback": "Vous avez voté pour tuer {target} et désigné {target2} pour subir vos représailles."
+            }
+        },
+        "Lawyer": {
+            "name": "Avocat",
+            "short": "Choisit un client pour le rendre inattaquable lors du lynchage du lendemain.",
+            "long": "Vous défendez les accusés. La nuit, vous choisissez un joueur comme client. Si ce joueur fait l'objet d'un procès de lynchage, la procédure échouera et il survivra.",
+            "night": {
+                "prompt": "Avocat, qui allez-vous défendre devant ce tribunal ?",
+                "button": "Défendre",
+                "feedback": "Vous préparez une défense pour {target}."
+            }
+        },
+        "Martyr": {
+            "name": "Martyr",
+            "short": "Offre une seconde vie à un joueur lors de sa propre mort.",
+            "long": "La nuit, vous pouvez choisir un joueur qui recevra votre force vitale au moment de votre décès.",
+            "night": {
+                "prompt": "Martyr, à qui allez-vous accorder une 2nde Vie lors de votre mort ?",
+                "button": "Bénir",
+                "feedback": "Vous veillez sur {target}."
+            }
+        },
+        "Mayor": {
+            "name": "Maire",
+            "short": "Son vote permet de départager une égalité d'accusations.",
+            "long": "Vous êtes le dirigeant du village. En raison de votre influence politique, votre vote permet de trancher en cas d'égalité lors des accusations quotidiennes. Vous pouvez désigner secrètement votre successeur. Votre successeur ne pourra désigner le sien que si son rôle n'a pas d'actions de nuit, comme un Villageois ou un Monstre.",
+            "night": {
+                "prompt": "Maire, qui sera le prochain maire ?",
+                "button": "Élire",
+                "feedback": "La politique, c'est formidable, n'est-ce pas {target} ;)"
+            }
+        },
+        "Monster": {
+            "name": "Monstre",
+            "short": "Gagne en solo s'il est le dernier survivant. Sans équipe.",
+            "long": "Vous êtes une créature surnaturelle. Vous n'êtes ni du côté des Villageois ni des Loups-Garous ; vous êtes seul. Vous êtes immunisé contre les attaques des loups et vous apparaissez comme un Loup-Garou. Victoire solo si vous êtes en vie avec au maximum un Loup-Garou vivant.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Sélectionner",
+                "feedback": "Vous avez fait un choix intéressant en désignant {target}."
+            }
+        },
+        "Prostitute": {
+            "name": "Prostituée",
+            "short": "Rend visite à un joueur la nuit et bloque ses actions nocturnes.",
+            "long": "Chaque nuit, vous pouvez rendre visite à un autre joueur. L'action nocturne du joueur visité est annulée en secret. Si vous ou le joueur visité êtes tué, vous mourez tous les deux. Rendez visite à la plupart des joueurs pour décrocher une victoire solo !",
+            "night": {
+                "prompt": "Prostituée, à qui allez-vous rendre visite ce soir ?",
+                "button": "Rendre visite",
+                "feedback": "Visite chez {target}."
+            }
+        },
+        "Random_Seer": {
+            "name": "Voyante Aléatoire",
+            "short": "Attribut secret : claire, paranoïaque, naïve, insensée",
+            "long": "25% claire (normale), 25% paranoïaque (voit des loups partout), 25% naïve (ne voit que des villageois), 25% insensée (voit le rôle opposé). À jouer idéalement avec la Voyante normale. L'état mental est un attribut secret.",
+            "night": {
+                "prompt": "Voyante, quel rôle souhaitez-vous scruter ?",
+                "button": "Enquêter",
+                "feedback": "Vous avez découvert le rôle de {target}."
+            }
+        },
+        "Revealer": {
+            "name": "Révélateur",
+            "short": "Révéler un rôle ? Si Loup : le loup meurt ; Si Villageois : vous mourez.",
+            "long": "Vous possédez un pouvoir à haut risque. Vous choisissez un joueur à 'Révéler'. S'il s'agit d'un Loup-Garou, il est exposé et tué sur-le-champ. S'il s'agit d'un Villageois, vous mourez de honte d'avoir accusé un innocent.",
+            "night": {
+                "prompt": "Révélateur : Démasquez un loup. Si vous vous trompez, vous mourez 💀",
+                "button": "Révéler",
+                "feedback": "Vous avez révélé {target}."
+            }
+        },
+        "Serial_Killer": {
+            "name": "Tueur en série",
+            "short": "Tue une personne chaque nuit. Gagne s'il est le dernier survivant.",
+            "long": "Vous êtes un acteur indépendant. Vous ne gagnez ni avec les Villageois ni avec les Loups-Garous. Chaque nuit, vous choisissez une victime à mutiler. Vos assassinats ne peuvent pas être bloqués par le Garde du corps. Vous ne pouvez l'emporter en solo qu'avec au maximum un autre humain vivant.",
+            "night": {
+                "prompt": "Tueur en série, quelle est votre prochaine victime ?",
+                "button": "Assassiner",
+                "feedback": "🪚 Vous avez préparé vos outils pour {target}."
+            }
+        },
+        "Sorcerer": {
+            "name": "Sorcier",
+            "short": "Équipe Loups-Garous. Cherche d'autres rôles magiques.",
+            "long": "Vous faites partie de l'équipe des Loups-Garous mais vous ne vous réveillez pas avec eux pour tuer. À la place, vous enquêtez sur les joueurs pour identifier qui est la Voyante ou d'autres utilisateurs de magie comme la Sorcière et le Révélateur.",
+            "night": {
+                "prompt": "Sorcier, trouvez la Voyante ou la Sorcière !",
+                "button": "Analyser",
+                "feedback": "Vous avez scruté l'obscurité et aperçu le rôle de {target}."
+            }
+        },
+        "Tough_Villager": {
+            "name": "Villageois Résistant",
+            "short": "Villageois pouvant survivre à une tentative d'assassinat.",
+            "long": "Vous n'avez pas de pouvoirs actifs, mais vous portez une armure. La première fois que vous subissez une attaque mortelle, vous y survivrez mystérieusement. Vous ne mourrez véritablement qu'à la seconde attaque.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Sélectionner",
+                "feedback": "Vous avez fait un choix intéressant en désignant {target}."
+            }
+        },
+        "Tough_Werewolf": {
+            "name": "Loup-Garou Résistant",
+            "short": "Survivera à la première tentative d'assassinat à son encontre.",
+            "long": "Vous chassez avec la meute. Si un Chasseur vous tire dessus, qu'une Sorcière vous empoisonne, que le village vous lynche ou qu'un Tueur en série vous attaque, vous survivrez à ce premier coup.",
+            "night": {
+                "prompt": "Loup-Garou, qui voulez-vous dévorer ?",
+                "button": "Tuer",
+                "feedback": "Vous êtes affamé(e) de {target}."
+            }
+        },
+        "Wild_Child": {
+            "name": "Enfant Sauvage",
+            "short": "Choisit un modèle. Si le modèle meurt, l'enfant devient un Loup-Garou.",
+            "long": "Lors de la première nuit, vous choisissez un autre joueur pour être votre 'Modèle'. Tant qu'il reste en vie et veille sur vous, vous demeurez humain. S'il meurt, vous vous transformez en Loup-Garou et rejoignez la meute.",
+            "night": {
+                "prompt": "Enfant Sauvage, choisissez votre Modèle :",
+                "button": "Choisir",
+                "feedback": "Votre modèle est {target}."
+            }
+        },
+        "Witch": {
+            "name": "Sorcière",
+            "short": "Possède deux potions : une pour tuer, une pour soigner.",
+            "long": "Vous vous réveillez avant les Loups-Garous. Vous pouvez utiliser votre Potion de Guérison pour sauver la victime si vous devinez juste, ou votre Potion de Poison pour éliminer un autre joueur de votre choix. Vous ne pouvez utiliser chaque potion qu'une seule fois par partie.",
+            "night": {
+                "prompt": "Sorcière, qui va consommer une potion ?",
+                "button": "Donner la potion",
+                "feedback": "{target} a consommé {potion}.",
+                "potion_heal": "Potion de Guérison",
+                "potion_poison": "Potion de Poison",
+                "potion_none": "Ne rien faire"
+            }
+        }
+    }
+}

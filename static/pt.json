@@ -1,0 +1,457 @@
+{
+    "_comment": "version 5.2.6.3; update language in index.html",
+    "prompts": {
+        "villager_0": "Quem morreria primeiro em um apocalipse zumbi?",
+        "villager_1": "Quem parece mais suspeito neste momento?",
+        "villager_2": "Quem gosta de lamber os dedos?",
+        "villager_3": "Dim didi dum :)",
+        "villager_4": "Quem mais provavelmente apoia política progressista?",
+        "villager_5": "Quem tem o sorriso mais bonito?",
+        "villager_6": "Quem tem maior probabilidade de ter um OnlyFans?",
+        "villager_7": "Quem é o mais fraco para bebida?",
+        "villager_8": "Quem tem o maior número de relacionamentos passados?"
+    },
+    "teams": {
+        "Villagers": "Aldeões",
+        "Werewolves": "Lobisomens",
+        "Neutral": "Neutros",
+        "Monster": "Monstro",
+        "Serial_Killer": "Assassino em Série"
+    },
+    "ui": {
+        "login": {
+            "error_rate_limit": "Muitas tentativas. Por favor, aguarde.",
+            "error_name_required": "Nome é obrigatório (sem caracteres especiais).",
+            "error_name_length": "O nome deve ter 20 caracteres ou menos.",
+            "error_code_required": "O código do jogo é obrigatório.",
+            "error_code_alnum": "O código do jogo deve ser alfanumérico.",
+            "error_code_length": "O código do jogo é muito longo.",
+            "error_code_invalid": "Código de jogo inválido.",
+            "error_lobby_full": "O lobby está cheio.",
+            "error_name_taken": "O nome já está em uso.",
+            "error_too_late": "O jogo já está em andamento."
+        },
+        "lobby": {
+            "add_player_btn": "Adicionar Jogador",
+            "admin_header": "Controles de Admin",
+            "chat_header": "Chat do Lobby",
+            "chat_placeholder": "Digite uma mensagem...",
+            "chat_restricted": "Chat exclusivo para admin",
+            "disable_timers": "Desativar Temporizadores",
+            "exclude_btn": "Excluir",
+            "game_code": "Código do Jogo:",
+            "game_mode_header": "Modo de Jogo",
+            "ghost_desc": "Os mortos podem votar... às vezes.",
+            "ghost_mode": "Ativar Modo Fantasma",
+            "min_players_warning": "Precisa de pelo menos 4 jogadores para iniciar.",
+            "new_code_placeholder": "Novo Código",
+            "pg_mode": "Modo Livre",
+            "pg_desc": "Perguntas diurnas adequadas para a família.",
+            "players_header": "Jogadores:",
+            "pnp_desc": "Modo de dispositivo único. Pausa os turnos.",
+            "pnp_mode": "Modo Passe e Jogue",
+            "random_roles_btn": "🎲 Selecionar Papéis Aleatórios",
+            "rating_guide": "💡 Guia de Equilíbrio",
+            "rating_neg": "- Negativo: Alinhado aos Lobisomens",
+            "rating_neu": "~ Zero: Neutro / Desconhecido",
+            "rating_note": "O botão \"Aleatório\" seleciona papéis equilibrados com um valor total próximo de 0. As ações noturnas dos papéis são processadas em ordem crescente, então 1 vai antes de 2.",
+            "rating_pos": "+ Positivo: Alinhado aos Aldeões",
+            "rating_title": "Classificação de Equilíbrio de Papéis:",
+            "role_count_label": "CONTAGEM DE PAPÉIS:",
+            "roles_header": "Papéis",
+            "roles_warning": "⚠️ Muitos papéis selecionados! Desmarque {count} papel(éis).",
+            "send_btn": "Enviar",
+            "set_code_btn": "Definir Código",
+            "set_code_label": "Definir Novo Código de Jogo:",
+            "set_timers_btn": "Definir Temporizadores",
+            "solo_win_desc": "Não espere por vitórias em equipe.",
+            "solo_win_mode": "Vitória solo encerra o jogo",
+            "start_game_btn": "Iniciar Jogo",
+            "timer_accusation": "Acusação (seg):",
+            "timer_lynch": "Votação de Linchamento (seg):",
+            "timer_night": "Noite (seg):",
+            "timers_header": "Configurações do Temporizador (+30seg)",
+            "title": "Lobby - Aguardando Jogadores",
+            "toggle_chat_btn": "Alternar Chat do Admin",
+            "waiting_text": "Aguardando jogadores...",
+            "you_suffix": "(Você)"
+        },
+        "game": {
+            "accusation_prompt": "Quem é o Lobisomem? Hora de discutir!",
+            "action_submitted": "Ação Enviada.",
+            "alert_error": "Erro: {msg}",
+            "alert_relogin": "Novo código de jogo definido.\nVocê será retornado à tela de login.",
+            "cannot_select_same": "Não é possível selecionar a mesma pessoa duas vezes!",
+            "chat_night_placeholder": "hora de dormir quieto...💤",
+            "chat_restricted_placeholder": "O chat está restrito.",
+            "chat_whisper_placeholder": "Sussurrar...",
+            "dead_message": "<h3>Você está morto 💀 Pode observar o jogo em silêncio.</h3>",
+            "done_back_btn": "Concluído / Voltar",
+            "final_role_item": "<strong>{name}</strong>{badges} era um(a) {role}",
+            "final_roles": "Papéis Finais:",
+            "force_phase_btn": "Forçar Próxima Fase",
+            "game_history": "Histórico do Jogo",
+            "game_loading": "Dormindo...",
+            "game_log_title": "Log do Jogo",
+            "game_over_title": "Fim de Jogo",
+            "ghost_active": "👻 Modo Fantasma Ativo: ...",
+            "ghost_chat_title": "Chat dos Fantasmas 👻",
+            "ghost_fail": "👻 Seus lamentos fantasmapagóricos não foram ouvidos...",
+            "identity_check_title": "Verificação de Identidade",
+            "living_chat_title": "Chat dos Vivos",
+            "loading": "Carregando...",
+            "lynch_prompt": "Você vai linchar <span style='color:#bb86fc'>{name}</span>?",
+            "next_phase_btn": "Próxima Fase",
+            "night_phase_title": "Fase Noturna 🌙",
+            "nobody": "Ninguém",
+            "pause_timers_btn": "Pausar Temporizadores ⏸️",
+            "players_header": "Jogadores",
+            "please_wait": "Por favor, aguarde...",
+            "pnp_instruction": "Selecione seu nome para realizar ações de jogador.",
+            "post_game_chat": "Chat Pós-Jogo",
+            "ready_for_night": "Pronto para a Noite?",
+            "rematch_status": "{count} / {total} jogadores votaram para retornar.",
+            "resume_timers_btn": "Retomar Temporizadores ▶️",
+            "return_lobby_btn": "Votar para Retornar ao Lobby",
+            "timer_disabled": "Temporizador ♾️",
+            "timer_left": "Tempo restante: ",
+            "time_up": "O tempo acabou!",
+            "voted_btn": "Votado!",
+            "voted_no": "Votaram Não:",
+            "voted_yes": "Votaram Sim:",
+            "vote_failed": "Votação falhou.",
+            "votes_needed": "Faltam <strong>{count}</strong> votos para dormir!",
+            "waiting_others": "Aguardando outros...",
+            "waiting_result": "Aguardando resultado...",
+            "win_generic": "{team} Venceu!",
+            "win_villagers": "Os Aldeões Venceram!",
+            "win_werewolves": "Os Lobisomens Venceram!",
+            "you_accused": "Você acusou <span style='color:#ff5252'>{name}</span>.",
+            "your_role_label": "Seu Papel:"
+        },
+        "pnp": {
+            "btn_cancel": "Cancelar",
+            "btn_no": "Não, voltar",
+            "btn_ready": "Estou Pronto",
+            "btn_yes": "Sim, eu sou {name}",
+            "confirm_msg": "Certifique-se de que <strong>{name}</strong> está com o dispositivo.<br>Não mostre a tela para mais ninguém.",
+            "confirm_title": "Confirmar Identidade",
+            "done_msg": "Ação Registrada.",
+            "done_title": "Concluído",
+            "force_msg": "⚠️ <strong>Aviso:</strong><br>Isso pulará os turnos restantes para esta fase.<br>Tem certeza?",
+            "force_title": "Forçar Próxima Fase",
+            "force_yes": "Sim, Forçar Próxima Fase",
+            "hub_day": "Acusação 🫵",
+            "hub_night": "Fase Noturna 🌙",
+            "hub_vote": "Votação de Linchamento 🔥",
+            "identity_ask": "Você é <strong>{name}</strong>?",
+            "identity_title": "Verificação de Identidade",
+            "pass_device": "Por favor, passe o dispositivo..."
+        }
+    },
+    "actions": {
+        "accuse": "Acusar",
+        "vote_sleep": "💤Votar para Dormir",
+        "vote_sleep_timer": "💤Votar para Dormir ({time}s)",
+        "voted_sleep": "Votou para Dormir 💤",
+        "lynch_yes": "SIM",
+        "lynch_no": "NÃO",
+        "kill": "Matar",
+        "protect": "Proteger",
+        "heal": "Curar",
+        "poison": "Envenenar"
+    },
+    "events": {
+        "accusation_made": "🫵 <strong>{accuser}</strong> acusa <strong>{target}</strong>!",
+        "accusation_none": "Sem acusações. 🌒 Dormindo...",
+        "chat_night_shh": "shhh... a aldeia está dormindo tranquilamente, <strong>{name}</strong>",
+        "chat_restricted": "O chat está restrito no momento.",
+        "cupid_info": "💘 Você está apaixonado por <strong>{name}</strong>! Se um morrer, ambos morrem.",
+        "cupid_info_dead": "Você morreu, mas deveria saber... 💘 Você estava apaixonado por <strong>{name}</strong>!",
+        "death_honey": "🍯 <strong>{role} {name}</strong> caiu em uma armadilha! {reason} 🐝",
+        "death_love": "💕 <strong>{name}</strong> morreu de coração partido! 😈 Era um(a) <strong>{role}</strong> ⚰️",
+        "death_retaliation": "⚔️ <strong>{name}</strong> mexeu com a pessoa errada! Era um(a) <strong>{role}</strong> ⚰️",
+        "death_reveal_human": "🤦 <strong>{name}</strong> revelou um Aldeão e morreu de vergonha! ⚰️",
+        "death_reveal_wolf": "🔦 <strong>{name}</strong> foi revelado como um(a) <strong>{role}</strong> e foi executado! ⚰️",
+        "death_secondary": "☠️ <strong>{name}</strong> também morreu! Motivo: {reason} ⚰️",
+        "death_serial": "🔪 Um corpo mutilado foi encontrado! <strong>{name}</strong> foi vítima de um Assassino em Série! 🩸 Era um(a) <strong>{role}</strong> ⚰️",
+        "death_witch": "⚗️ Um som borbulhante foi ouvido... ☠ <strong>{name}</strong> se dissolveu em lama. Era um(a) <strong>{role}</strong> ⚰️",
+        "death_wolf": "🐾 Restos de um corpo foram encontrados! <strong>{name}</strong> foi morto(a) 🫀 Era um(a) <strong>{role}</strong> ⚰️",
+        "fool_win": "🤡 O Tolo <strong>{name}</strong> enganou a todos e foi linchado, obtendo uma Vitória Solo! 🥇",
+        "lawyer_save": "⚖️ <strong>{name}</strong> foi votado para linchamento, mas seu Advogado encontrou uma brecha!",
+        "lovers_pact": "💘 <strong>Pacto dos Amantes:</strong> {name} morreu de coração partido 💔 Era um(a) {role}.",
+        "lynch_armor": "⚖️ A aldeia votou para linchar, mas... <strong>estranhamente, ninguém morre.</strong>",
+        "lynch_fail": "Ninguém foi linchado 🕊️",
+        "lynch_result": "⚖️ <strong>{name}</strong> foi linchado(a)! Era um(a) {role} ⚰️",
+        "lynch_success": "⚖️ <strong>{name}</strong> foi linchado(a)! Era um(a) <strong>{role}</strong> ⚰️",
+        "mayor_tie": "⚖️ <strong>Voto de Desempate!</strong> O Prefeito desempatou contra {target}!",
+        "night_kill": "🐾 Restos de um corpo foram encontrados! <strong>{name}</strong> foi morto(a). Era um(a) {role}.",
+        "phase_change_msg": "Uma nova fase começou: <strong>{phase}</strong>.",
+        "prostitute_block": "💋 Você recebeu a visita da Prostituta e ficou muito distraído(a)! 💦",
+        "prostitute_collat": "👠 <strong>Dano Colateral do Encontro:</strong> {name} também morre 🔞 Era um(a) {role}.",
+        "prostitute_win": "🥰 A Prostituta fez muitos amigos e alcançou uma Vitória Solo 🥇",
+        "seer_result": "🔮 Sua visão revela que <strong>{name}</strong> é um(a) <strong>{role}</strong>.",
+        "solo_win_continue": "🥇 <span style='color: #fdd835'>{role} {name}</span> alcançou uma Vitória Solo!",
+        "strangely": "Estranhamente, ninguém morre...",
+        "sun_rise_safe": "🌞 O sol nasce e ninguém foi morto.",
+        "tie_deadlock": "Empate sem solução. Ninguém foi linchado.",
+        "tie_restart": "⚖️ Votação empatada! Rediscutam.",
+        "trial_started": "⛓️ <strong>{target}</strong> está em julgamento!",
+        "village_poll": "📊 <strong>Pesquisa da Aldeia:</strong> <em>{prompt}</em> <span style='color: #ff5252'><strong>{target}</strong></span>",
+        "win_solo": "Vencedor Solo {role} {name} cumpriu seus objetivos!",
+        "win_villagers": "Todos os Lobisomens foram erradicados.",
+        "win_werewolves": "Os Lobisomens dominaram a aldeia.",
+        "wolf_lone": "Você é o único Lobisomem 🐺",
+        "wolf_team": "Você é um Lobisomem 🐺 Seus companheiros Lobisomens são: <strong>{mates}</strong>."
+    },
+    "roles": {
+        "Magic_User": {
+            "name": "Usuário de Magia"
+        },
+        "Villager": {
+            "name": "Aldeão",
+            "short": "Encontre os Lobisomens e vote para eliminá-los.",
+            "long": "Você não tem habilidades noturnas especiais. Sua força está no seu voto e em suas habilidades de dedução. Ouça os outros, encontre as inconsistências e linche as feras.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Selecionar",
+                "feedback": "Você fez uma escolha interessante ao escolher {target}. Agora você está sonhando com comidas saborosas enquanto as criaturas da noite se movimentam..."
+            }
+        },
+        "Werewolf": {
+            "name": "Lobisomem",
+            "short": "Mate Aldeões à noite. Não seja pego.",
+            "long": "Você faz parte da alcateia. Todas as noites, você acorda com os outros Lobisomens e deve concordar unanimemente/+80% em uma vítima para matar. Durante o dia, você deve colaborar com os outros Lobisomens enquanto age como um Aldeão inocente para evitar ser pego.",
+            "night": {
+                "prompt": "Lobisomem, quem você vai devorar?",
+                "button": "Matar",
+                "feedback": "Você está com fome de {target}."
+            }
+        },
+        "Seer": {
+            "name": "Vidente",
+            "short": "Veja o papel de um jogador à noite! (Lobisomem?)",
+            "long": "Você é o investigador mais poderoso da aldeia. Todas as noites, você seleciona um jogador para revelar a equipe dele - lobisomens ou aldeões. Note que o Monstro é visto como um Lobisomem.",
+            "night": {
+                "prompt": "Vidente, de quem você verá o papel?",
+                "button": "Investigar",
+                "feedback": "Você viu o papel de {target}."
+            }
+        },
+        "Alpha_Werewolf": {
+            "name": "Lobisomem Alpha",
+            "short": "Vitória solo se for o último restante.",
+            "long": "Você é o líder dos Lobisomens. Você vota com a alcateia para matar à noite. No entanto, seu objetivo é ficar sozinho no topo da montanha. Vitória solo se for o único lobisomem vivo com no máximo um não-Monstro vivo.",
+            "night": {
+                "prompt": "Lobisomem, quem você vai devorar?",
+                "button": "Matar",
+                "feedback": "Você está com fome de {target}."
+            }
+        },
+        "Bodyguard": {
+            "name": "Segurança",
+            "short": "Escolhe um jogador para proteger dos Lobisomens.",
+            "long": "Todas as noites, você pode escolher um jogador para proteger. Se os Lobisomens atacarem esse jogador, sua proteção o salvará e ninguém morrerá. Você não pode proteger a mesma pessoa duas noites seguidas.",
+            "night": {
+                "prompt": "Segurança, quem você vai proteger?",
+                "button": "Proteger",
+                "feedback": "Enviando ordens de proteção para {target}."
+            }
+        },
+        "Cupid": {
+            "name": "Cúpido",
+            "short": "Vincula dois jogadores em um amor fatal.",
+            "long": "Na sua primeira noite, escolha dois jogadores para serem os 'Amantes'. Eles saberão o nome de seu amante. Seus destinos estarão vinculados: se um for morto (à noite ou por linchamento), o outro morre imediatamente de coração partido.",
+            "night": {
+                "prompt": "Selecione os amantes:",
+                "description": "Os jogadores selecionados estão fatalmente apaixonados. Se um morrer, o outro morre de desgosto.",
+                "button": "Atirar Flecha",
+                "feedback": "O amor está no ar... {target} e {target2}."
+            }
+        },
+        "Demented_Villager": {
+            "name": "Aldeão Perturbado",
+            "short": "Vitória solo se for o último restante.",
+            "long": "Você não tem poderes especiais e aparece como um Aldeão para a Vidente. No entanto, o ChatGPT o convenceu a matar todos para VENCER. Note que você não será o último se restar um Monstro, Isca, Caçador, Assassino em Série ou Criança Selvagem.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Selecionar",
+                "feedback": "Você fez uma escolha interessante ao escolher {target}."
+            }
+        },
+        "Fool": {
+            "name": "Tolo",
+            "short": "Tenta ser linchado pela aldeia.",
+            "long": "Você é um agente neutro do caos. Você não faz parte dos aldeões nem dos lobisomens. Sua vitória suprema acontece se você convencer a cidade a linchá-lo.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Selecionar",
+                "feedback": "Você fez uma escolha interessante ao escolher {target}."
+            }
+        },
+        "Honeypot": {
+            "name": "Isca",
+            "short": "Um papel armadilha. Se morto, seu assassino morre também.",
+            "long": "Você é um Aldeão, mas perigoso de se tocar. Se você for morto, seja por Lobisomens ou por uma multidão de Linchamento, eles pagarão com a própria vida.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Selecionar",
+                "feedback": "Você fez uma escolha interessante ao escolher {target}."
+            }
+        },
+        "Hunter": {
+            "name": "Caçador",
+            "short": "Pode atirar em outro jogador com o último suspiro.",
+            "long": "Durante a noite, você pode selecionar alguém para matar caso você venha a morrer.",
+            "night": {
+                "prompt": "Caçador: Em quem você atirará SE você morrer?",
+                "button": "Mirar",
+                "feedback": "Você está mirando em {target} (só dispara se você morrer)."
+            }
+        },
+        "Backlash_Werewolf": {
+            "name": "Lobisomem Vingativo",
+            "short": "Pode atirar em outro jogador com o último suspiro.",
+            "long": "Você é um Lobisomem com reflexos mortais. Você pode escolher um jogador à Noite para se vingar caso morra.",
+            "night": {
+                "prompt": "Ações do Lobisomem Vingativo",
+                "description": "1. Votar no Ataque Noturno (Ação da Alcateia)<br>2. Selecionar um Alvo de Rancor (Morre se você morrer)",
+                "button": "Enviar Escolhas",
+                "feedback": "Você votou para matar {target} e marcou {target2} para retaliação."
+            }
+        },
+        "Lawyer": {
+            "name": "Advogado",
+            "short": "Escolhe um cliente para ser inlinchável no dia seguinte.",
+            "long": "Você trabalha para defender os acusados. À noite, escolhe um jogador para ser seu cliente. Se esse jogador for a julgamento para linchamento, o linchamento falhará e ele sobreviverá.",
+            "night": {
+                "prompt": "Advogado, quem você defenderá neste tribunal de fachada?",
+                "button": "Defender",
+                "feedback": "Você está preparando uma defesa para {target}."
+            }
+        },
+        "Martyr": {
+            "name": "Mártir",
+            "short": "Concede a um jogador uma 2ª vida após a sua morte.",
+            "long": "À noite, você pode selecionar um jogador para absorver sua força vital após a sua morte.",
+            "night": {
+                "prompt": "Mártir, a quem você concederá uma 2ª Vida quando morrer?",
+                "button": "Abençoar",
+                "feedback": "Você está cuidando de {target}."
+            }
+        },
+        "Mayor": {
+            "name": "Prefeito",
+            "short": "O voto pode desempatar acusações.",
+            "long": "Você é o líder da aldeia. Devido à sua influência política, seu voto tem peso de desempate durante a acusação diária. Você pode anunciar secretamente seu sucessor. Seu sucessor só poderá nomear um substituto se o papel dele não tiver ações noturnas, como um Aldeão ou Monstro.",
+            "night": {
+                "prompt": "Prefeito, quem será o próximo prefeito?",
+                "button": "Eleger",
+                "feedback": "A política é fantástica, né {target} ;)"
+            }
+        },
+        "Monster": {
+            "name": "Monstro",
+            "short": "Vitória solo se for o último restante. Sem equipe.",
+            "long": "Você é uma fera sobrenatural. Você não está na equipe dos Aldeões nem na dos Lobisomens; está por conta própria. É imune aos ataques de Lobisomens e é visto como um Lobisomem. Vitória solo se estiver vivo com no máximo um Lobisomem vivo.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Selecionar",
+                "feedback": "Você fez uma escolha interessante ao escolher {target}."
+            }
+        },
+        "Prostitute": {
+            "name": "Prostituta",
+            "short": "Visite um jogador à noite e bloqueie suas ações noturnas.",
+            "long": "A cada noite, você pode visitar outro jogador. A escolha noturna do jogador visitado é secretamente cancelada. Se você ou o jogador visitado forem mortos, ambos morrem. Visite a maioria dos jogadores para obter uma vitória solo!",
+            "night": {
+                "prompt": "Prostituta, quem você visitará esta noite?",
+                "button": "Visitar",
+                "feedback": "Visitando {target}."
+            }
+        },
+        "Random_Seer": {
+            "name": "Vidente Aleatória",
+            "short": "Atributo secreto: sã, paranoica, ingênua, insana",
+            "long": "25% sã normal, 25% paranoica (vê lobisomens em todos os lugares), 25% ingênua (vê apenas aldeões), 25% insana (vê o papel oposto). Deve ser jogada junto com a Vidente normal. O estado mental é um atributo secreto.",
+            "night": {
+                "prompt": "Vidente, de quem você verá o papel?",
+                "button": "Investigar",
+                "feedback": "Você viu o papel de {target}."
+            }
+        },
+        "Revealer": {
+            "name": "Revelador",
+            "short": "Revelar papel? Revelado Lobo: Lobo morre; Revelado Aldeão: Você morre.",
+            "long": "Você tem um poder de alto risco. Escolha um jogador para 'Revelar'. Se ele for um Lobisomem, será exposto e morto imediatamente. Se for um Aldeão, você morre de vergonha por acusar um inocente.",
+            "night": {
+                "prompt": "Revelador: Exponha um lobo. Se errar, você morre 💀",
+                "button": "Revelar",
+                "feedback": "Você revelou {target}."
+            }
+        },
+        "Serial_Killer": {
+            "name": "Assassino em Série",
+            "short": "Mata uma pessoa por noite. Vence se for o último restante.",
+            "long": "Você é um terceiro elemento. Você não vence com os Aldeões nem com os Lobisomens. A cada noite, escolhe uma vítima para mutilar. Seus ataques não podem ser impedidos pelo Segurança. Você só pode obter vitória solo com no máximo um outro humano vivo.",
+            "night": {
+                "prompt": "Assassino em Série, quem é sua próxima vítima?",
+                "button": "Assassinar",
+                "feedback": "🪚Você preparou suas ferramentas para {target}."
+            }
+        },
+        "Sorcerer": {
+            "name": "Feiticeiro",
+            "short": "Equipe Lobisomem. Procure outros papéis mágicos.",
+            "long": "Você está na equipe dos Lobisomens, mas não acorda com eles para matar. Em vez disso, investiga jogadores para identificar quem é a Vidente ou outros usuários de magia como a Bruxa e o Revelador.",
+            "night": {
+                "prompt": "Feiticeiro, encontre a Vidente ou a Bruxa!",
+                "button": "Rastrear",
+                "feedback": "Você olhou para o vazio e viu o papel de {target}."
+            }
+        },
+        "Tough_Villager": {
+            "name": "Aldeão Resistente",
+            "short": "Aldeão que pode sobreviver a uma morte.",
+            "long": "Você não tem poderes ativos, mas está vestindo uma armadura. Na primeira vez que morrer, sobreviverá misteriosamente. Você só morre de fato na sua segunda morte.",
+            "night": {
+                "prompt": "{prompt}",
+                "button": "Selecionar",
+                "feedback": "Você fez uma escolha interessante ao escolher {target}."
+            }
+        },
+        "Tough_Werewolf": {
+            "name": "Lobisomem Resistente",
+            "short": "Sobreviverá à primeira tentativa contra sua vida.",
+            "long": "Você caça com a alcateia. Se um Caçador atirar em você, uma Bruxa o envenenar, uma multidão de Linchamento o alvejar ou o Assassino em Série o atacar, você sobreviverá a esse primeiro golpe.",
+            "night": {
+                "prompt": "Lobisomem, quem você vai devorar?",
+                "button": "Matar",
+                "feedback": "Você está com fome de {target}."
+            }
+        },
+        "Wild_Child": {
+            "name": "Criança Selvagem",
+            "short": "Escolhe um modelo. Se ele morrer, a criança vira Lobisomem.",
+            "long": "Na primeira noite, você escolhe outro jogador para ser seu 'Modelo'. Enquanto ele viver e cuidar de você, você permanecerá humano. Se ele morrer, você se tornará um Lobisomem e se juntará à alcateia.",
+            "night": {
+                "prompt": "Criança Selvagem, escolha seu Modelo:",
+                "button": "Escolher",
+                "feedback": "Você admira {target}."
+            }
+        },
+        "Witch": {
+            "name": "Bruxa",
+            "short": "Possui duas poções: uma para matar, uma para curar.",
+            "long": "Você acorda antes dos Lobisomens. Pode usar sua Poção de Cura para tentar salvar a vítima se adivinhar corretamente, ou sua Poção de Veneno para matar outro jogador à sua escolha. Cada poção só pode ser usada uma vez por jogo.",
+            "night": {
+                "prompt": "Bruxa, quem consumirá uma poção?",
+                "button": "Dar Poção",
+                "feedback": "{target} consumiu {potion}.",
+                "potion_heal": "Poção de Cura",
+                "potion_poison": "Poção de Veneno",
+                "potion_none": "Fazer Nada"
+            }
+        }
+    }
+}

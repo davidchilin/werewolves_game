@@ -1,5 +1,4 @@
-[🇺🇸 English](README.md) | [🇬🇹 Español](README.es.md) |
-[🇩🇪 Deutsch](README.de.md)
+[🇨🇦 English](README.md) | [🇬🇹 Español](README.es.md) | [🇩🇪 Deutsch](README.de.md) | [🇧🇷 Português](README.pt.md) | [🇫🇷 Français](README.fr.md)
 <a href="https://f-droid.org/packages/io.github.davidchilin.werewolves_game/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" align="right" height=60/></a>
 <a href="https://apt.izzysoft.de/fdroid/index/apk/io.github.davidchilin.werewolves_game?repo=main"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" align="right" height=60/></a>
 <a href="https://github.com/davidchilin/werewolves_game/releases"><img src="https://raw.githubusercontent.com/andOTP/andOTP/master/assets/badges/get-it-on-github.png" alt="Get it on GitHub" align="right" height=60></a>
@@ -13,6 +12,21 @@
 [Releases](https://github.com/davidchilin/werewolves_game/releases)
 下载服务端应用（[Android/APK](https://github.com/davidchilin/werewolves_game/releases)
 和 Linux/x86）。
+
+## **Table of Contents**
+- [**简介**](#------)
+- [**核心功能**](#--------)
+- [**游戏阶段**](#--------)
+- [**角色**](#------)
+  * [🌻 村庄阵营](#-------)
+  * [🐺 狼人阵营](#-------)
+  * [🎭 中立与单人（混乱）](#------------)
+- [**搭建与运行**](#---------)
+  * [游戏配置（config.py）](#-----configpy-)
+  * [添加自定义角色](#-------)
+  * [添加本地化 / 语言翻译](#------------)
+  * [Android 应用](#android---)
+  * [许可证](#---)
 
 ## **简介**
 
