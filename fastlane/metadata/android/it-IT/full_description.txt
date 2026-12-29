@@ -1,0 +1,21 @@
+<p>werewolves_game avvia sul tuo dispositivo un sito per giocare a Lupus in Fabula, a cui altri giocatori sulla stessa rete Wi-Fi possono collegarsi (non è necessaria alcuna connessione Internet). L'app ti fornisce l'indirizzo web (http, non https) in cui viene ospitata la partita.</p>
+
+<p>La prima persona che entra nella lobby (codice iniziale: "W") oppure il giocatore che usa il codice amministratore ("BLM") diventa l'amministratore e può controllare le impostazioni della partita, inclusi i ruoli, i timer e altre opzioni.</p>
+
+<p>Il vantaggio più importante è che l'app gestisce automaticamente l'intera partita: <b>non serve un narratore umano</b>. Tutti possono partecipare al gioco!</p>
+
+<p><b>Come installare e giocare:</b><br>
+Scarica l'APK, disponibile per dispositivi arm64 v8a (consulta GitHub per le versioni Linux x86 e arm v7). Durante l'installazione l'APK chiederà conferma: seleziona Sì (informazioni sulla partita e codice sorgente sono disponibili nel repository e l'APK viene compilato automaticamente su GitHub tramite GitHub Actions). Al primo avvio l'app chiederà il permesso di restare attiva in background: seleziona Sì, altrimenti il server potrebbe smettere di rispondere quando l'app è in background. Puoi scegliere qualsiasi porta; quella predefinita è 5000 (si consiglia un valore maggiore o uguale a 5000). Il server dell'APK ti mostra l'indirizzo web della partita e un codice QR, ad esempio http://192.168.1.5:5000: basta digitare quell'indirizzo o incollarlo nel browser. La prima persona che entra nella lobby diventa amministratore; la password iniziale è "W" oppure l'amministratore può usare il codice iniziale "BLM". Servono almeno 4 giocatori (7 o più sono l'ideale) per abilitare il pulsante "Inizia partita". Una volta iniziata, la partita assegna segretamente i ruoli e alterna automaticamente le fasi "Notte" e "Giorno", gestendo eliminazioni, votazioni e condizioni di vittoria. Alla prima partita ti consigliamo di <i>disattivare i timer</i> e lasciare che l'amministratore <i>avanzi manualmente alla fase successiva</i>. Buon divertimento!</p>
+
+<p><b>Funzionalità principali:</b></p>
+<ul>
+    <li><b>Ciclo di gioco automatizzato:</b> il server gestisce tutte le fasi, le azioni notturne e i controlli di vittoria (Abitanti del villaggio, Lupi mannari o vincitori solitari).</li>
+    <li><b>📱 Modalità Passa-e-Gioca:</b> hai un solo dispositivo? Passa un unico telefono tra i giocatori: un'interfaccia sicura li guiderà a confermare l'identità prima di mostrare il loro ruolo segreto.</li>
+    <li><b>👻 Modalità Fantasma:</b> mantiene coinvolti i giocatori eliminati! I fantasmi hanno una piccola possibilità di partecipare alle fasi di accusa e voto per il linciaggio.</li>
+    <li><b>🎭 24 ruoli unici:</b> gioca con ruoli complessi come il Lupo mannaro Alfa, la Prostituta, l'Avvocato e il Serial killer.</li>
+    <li><b>🏆 Condizioni di vittoria solitaria:</b> ruoli neutri come il Mostro, il Matto o l'Abitante del villaggio demente possono vincere da soli, senza le alleanze tradizionali delle squadre.</li>
+    <li><b>🌍 Lingue multiple:</b> gioca una singola partita con l'interfaccia tradotta simultaneamente in più lingue.</li>
+    <li><b>Controlli amministrativi completi:</b> l'amministratore della lobby può modificare la durata dei timer, espellere i giocatori e cambiare le regole della partita al volo.</li>
+</ul>
+
+<p>Riunisci i tuoi amici, collegateli alla stessa rete Wi-Fi e scoprite chi, tra voi, è un lupo mannaro!</p>

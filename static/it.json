@@ -1,0 +1,457 @@
+{
+  "_comment": "version 5.2.6.1; update language in index.html",
+  "prompts": {
+    "villager_0": "Chi morirebbe per primo in un'apocalisse zombie?",
+    "villager_1": "Chi sembra più sospettoso in questo momento?",
+    "villager_2": "Chi si lecca le dita mentre mangia?",
+    "villager_3": "Dim didi dum :)",
+    "villager_4": "Chi è più probabile che sostenga Bernie?",
+    "villager_5": "Chi ha il sorriso più dolce?",
+    "villager_6": "Chi è più probabile che abbia un account OnlyFans?",
+    "villager_7": "Chi regge meno l'alcol?",
+    "villager_8": "Chi ha avuto più partner sessuali?"
+  },
+  "teams": {
+    "Villagers": "Abitanti del villaggio",
+    "Werewolves": "Lupi mannari",
+    "Neutral": "Neutro",
+    "Monster": "Mostro",
+    "Serial_Killer": "Serial killer"
+  },
+  "ui": {
+    "login": {
+      "error_rate_limit": "Troppi tentativi. Attendi.",
+      "error_name_required": "Il nome è obbligatorio (senza caratteri speciali).",
+      "error_name_length": "Il nome può contenere al massimo 20 caratteri.",
+      "error_code_required": "Il codice partita è obbligatorio.",
+      "error_code_alnum": "Il codice partita deve essere alfanumerico.",
+      "error_code_length": "Il codice partita è troppo lungo.",
+      "error_code_invalid": "Codice partita non valido.",
+      "error_lobby_full": "La lobby è al completo.",
+      "error_name_taken": "Questo nome è già in uso.",
+      "error_too_late": "La partita è già in corso."
+    },
+    "lobby": {
+      "add_player_btn": "Aggiungi giocatore",
+      "admin_header": "Controlli amministratore",
+      "chat_header": "Chat della lobby",
+      "chat_placeholder": "Scrivi un messaggio...",
+      "chat_restricted": "La chat è riservata agli amministratori",
+      "disable_timers": "Disattiva i timer",
+      "exclude_btn": "Escludi",
+      "game_code": "Codice partita:",
+      "game_mode_header": "Modalità di gioco",
+      "ghost_desc": "I morti possono votare... a volte.",
+      "ghost_mode": "Attiva la modalità fantasma",
+      "min_players_warning": "Servono almeno 4 giocatori per iniziare.",
+      "new_code_placeholder": "Nuovo codice",
+      "pg_mode": "Modalità famiglia",
+      "pg_desc": "Domande diurne adatte a tutta la famiglia.",
+      "players_header": "Giocatori:",
+      "pnp_desc": "Modalità a dispositivo unico. Mette in pausa i turni.",
+      "pnp_mode": "Modalità passa e gioca",
+      "random_roles_btn": "🎲 Seleziona ruoli casuali",
+      "rating_guide": "💡 Guida al bilanciamento",
+      "rating_neg": "- Negativo: allineato ai lupi mannari",
+      "rating_neu": "~ Zero: neutrale / sconosciuto",
+      "rating_note": "Il pulsante «Casuali» seleziona ruoli equilibrati con un valore totale vicino a 0. Le azioni notturne dei ruoli vengono elaborate in ordine crescente: 1 prima di 2.",
+      "rating_pos": "+ Positivo: allineato agli abitanti del villaggio",
+      "rating_title": "Bilanciamento dei ruoli:",
+      "role_count_label": "NUMERO DI RUOLI:",
+      "roles_header": "Ruoli",
+      "roles_warning": "⚠️ Hai selezionato troppi ruoli! Deseleziona {count} ruolo/i.",
+      "send_btn": "Invia",
+      "set_code_btn": "Imposta codice",
+      "set_code_label": "Imposta un nuovo codice partita:",
+      "set_timers_btn": "Imposta i timer",
+      "solo_win_desc": "Non aspettare la vittoria di una squadra.",
+      "solo_win_mode": "La vittoria in solitaria termina la partita",
+      "start_game_btn": "Inizia la partita",
+      "timer_accusation": "Accuse (sec):",
+      "timer_lynch": "Voto per il linciaggio (sec):",
+      "timer_night": "Notte (sec):",
+      "timers_header": "Impostazioni timer (+30 sec)",
+      "title": "Lobby - In attesa dei giocatori",
+      "toggle_chat_btn": "Attiva/disattiva la chat amministratore",
+      "waiting_text": "In attesa dei giocatori...",
+      "you_suffix": "(Tu)"
+    },
+    "game": {
+      "accusation_prompt": "Chi è il lupo mannaro? È il momento di discuterne!",
+      "action_submitted": "Azione inviata.",
+      "alert_error": "Errore: {msg}",
+      "alert_relogin": "È stato impostato un nuovo codice partita.\nOra tornerai alla schermata di accesso.",
+      "cannot_select_same": "Non puoi selezionare due volte la stessa persona!",
+      "chat_night_placeholder": "Momento di calma e sonno...💤",
+      "chat_restricted_placeholder": "La chat è limitata.",
+      "chat_whisper_placeholder": "Sussurra...",
+      "dead_message": "<h3>Sei morto 💀 Puoi osservare la partita in silenzio.</h3>",
+      "done_back_btn": "Fatto / Indietro",
+      "final_role_item": "<strong>{name}</strong>{badges} era {role}",
+      "final_roles": "Ruoli finali:",
+      "force_phase_btn": "Forza la fase successiva",
+      "game_history": "Cronologia della partita",
+      "game_loading": "Ti stai addormentando...",
+      "game_log_title": "Registro della partita",
+      "game_over_title": "Partita terminata",
+      "ghost_active": "👻 Modalità fantasma attiva: ...",
+      "ghost_chat_title": "Chat dei fantasmi 👻",
+      "ghost_fail": "👻 I tuoi lamenti spettrali sono rimasti inascoltati...",
+      "identity_check_title": "Verifica dell’identità",
+      "living_chat_title": "Chat dei vivi",
+      "loading": "Caricamento...",
+      "lynch_prompt": "Vuoi linciare <span style='color:#bb86fc'>{name}</span>?",
+      "next_phase_btn": "Fase successiva",
+      "night_phase_title": "Fase notturna 🌙",
+      "nobody": "Nessuno",
+      "pause_timers_btn": "Metti in pausa i timer ⏸️",
+      "players_header": "Giocatori",
+      "please_wait": "Attendi...",
+      "pnp_instruction": "Seleziona il tuo nome per eseguire le azioni del giocatore.",
+      "post_game_chat": "Chat dopo la partita",
+      "ready_for_night": "Pronti per la notte?",
+      "rematch_status": "{count} / {total} giocatori hanno votato per tornare.",
+      "resume_timers_btn": "Riprendi i timer ▶️",
+      "return_lobby_btn": "Vota per tornare alla lobby",
+      "timer_disabled": "Timer ♾️",
+      "timer_left": "Tempo rimasto: ",
+      "time_up": "Tempo scaduto!",
+      "voted_btn": "Hai votato!",
+      "voted_no": "Ha votato no:",
+      "voted_yes": "Ha votato sì:",
+      "vote_failed": "Voto non riuscito.",
+      "votes_needed": "Servono ancora <strong>{count}</strong> voti per andare a dormire!",
+      "waiting_others": "In attesa degli altri...",
+      "waiting_result": "In attesa del risultato...",
+      "win_generic": "Ha vinto {team}!",
+      "win_villagers": "Vincono gli abitanti del villaggio!",
+      "win_werewolves": "Vincono i lupi mannari!",
+      "you_accused": "Hai accusato <span style='color:#ff5252'>{name}</span>.",
+      "your_role_label": "Il tuo ruolo:"
+    },
+    "pnp": {
+      "btn_cancel": "Annulla",
+      "btn_no": "No, torna indietro",
+      "btn_ready": "Sono pronto",
+      "btn_yes": "Sì, sono {name}",
+      "confirm_msg": "Assicurati che <strong>{name}</strong> abbia il dispositivo.<br>Non mostrare lo schermo a nessun altro.",
+      "confirm_title": "Conferma identità",
+      "done_msg": "Azione registrata.",
+      "done_title": "Fatto",
+      "force_msg": "⚠️ <strong>Attenzione:</strong><br>Questo salterà i turni rimanenti di questa fase.<br>Vuoi continuare?",
+      "force_title": "Forza la fase successiva",
+      "force_yes": "Sì, forza la fase successiva",
+      "hub_day": "Accusa 🫵",
+      "hub_night": "Fase notturna 🌙",
+      "hub_vote": "Voto per il linciaggio 🔥",
+      "identity_ask": "Sei <strong>{name}</strong>?",
+      "identity_title": "Verifica dell’identità",
+      "pass_device": "Passa il dispositivo..."
+    }
+  },
+  "actions": {
+    "accuse": "Accusa",
+    "vote_sleep": "💤 Vota per andare a dormire",
+    "vote_sleep_timer": "💤 Vota per andare a dormire ({time}s)",
+    "voted_sleep": "Hai votato per andare a dormire 💤",
+    "lynch_yes": "SÌ",
+    "lynch_no": "NO",
+    "kill": "Uccidi",
+    "protect": "Proteggi",
+    "heal": "Cura",
+    "poison": "Avvelena"
+  },
+  "events": {
+    "accusation_made": "🫵 <strong>{accuser}</strong> accusa <strong>{target}</strong>!",
+    "accusation_none": "Nessuna accusa.🌒 Si va a dormire...",
+    "chat_night_shh": "Shhh... il villaggio dorme tranquillo, <strong>{name}</strong>",
+    "chat_restricted": "La chat è attualmente limitata.",
+    "cupid_info": "💘 Sei innamorato di <strong>{name}</strong>! Se uno di voi muore, morirete entrambi.",
+    "cupid_info_dead": "Sei morto, ma sappi che... 💘 Eri innamorato di <strong>{name}</strong>!",
+    "death_honey": "🍯 <strong>{role} {name}</strong> è caduto in trappola! {reason} 🐝",
+    "death_love": "💕 <strong>{name}</strong> è morto di dolore! 😈 Era un <strong>{role}</strong> ⚰️",
+    "death_retaliation": "⚔️ <strong>{name}</strong> se l’è presa con la persona sbagliata! Era <strong>{role}</strong> ⚰️",
+    "death_reveal_human": "🤦 <strong>{name}</strong> ha smascherato un abitante del villaggio ed è morto dalla vergogna! ⚰️",
+    "death_reveal_wolf": "🔦 <strong>{name}</strong> è stato smascherato come <strong>{role}</strong> e impiccato! ⚰️",
+    "death_secondary": "☠️ Anche <strong>{name}</strong> è morto! Motivo: {reason} ⚰️",
+    "death_serial": "🔪 È stato trovato un corpo mutilato! <strong>{name}</strong> è stato vittima di un serial killer! 🩸 Era <strong>{role}</strong> ⚰️",
+    "death_witch": "⚗️ Si è sentito un gorgoglio... ☠ <strong>{name}</strong> si è dissolto in una poltiglia. Era <strong>{role}</strong> ⚰️",
+    "death_wolf": "🐾 Sono stati trovati i resti di un corpo! <strong>{name}</strong> è stato ucciso 🫀 Era <strong>{role}</strong> ⚰️",
+    "fool_win": "🤡 Il Matto <strong>{name}</strong> vi ha ingannati tutti e si è fatto linciare per ottenere una vittoria in solitaria! 🥇",
+    "lawyer_save": "⚖️ <strong>{name}</strong> è stato eliminato dal voto, ma il suo Avvocato ha trovato un cavillo!",
+    "lovers_pact": "💘 <strong>Patto degli innamorati:</strong> {name} muore di crepacuore 💔 Era {role}.",
+    "lynch_armor": "⚖️ Il villaggio ha votato per il linciaggio, ma... <strong>stranamente, non muore nessuno.</strong>",
+    "lynch_fail": "Nessuno è stato linciato 🕊️",
+    "lynch_result": "⚖️ <strong>{name}</strong> è stato linciato! Era {role} ⚰️",
+    "lynch_success": "⚖️ <strong>{name}</strong> è stato linciato! Era <strong>{role}</strong> ⚰️",
+    "mayor_tie": "⚖️ <strong>Parità!</strong> Il sindaco ha risolto la parità contro {target}!",
+    "night_kill": "🐾 Sono stati trovati i resti di un corpo! <strong>{name}</strong> è stato ucciso. Era {role}.",
+    "phase_change_msg": "Inizia una nuova fase: <strong>{phase}</strong>.",
+    "prostitute_block": "💋 Hai ricevuto la visita della prostituta e ti sei distratto troppo! 💦",
+    "prostitute_collat": "👠 <strong>Danno collaterale:</strong> muore anche {name} 🔞 Era {role}.",
+    "prostitute_win": "🥰 La prostituta ha stretto molte amicizie e ottenuto una vittoria in solitaria 🥇",
+    "seer_result": "🔮 La tua visione rivela che <strong>{name}</strong> è <strong>{role}</strong>.",
+    "solo_win_continue": "🥇 <span style='color: #fdd835'>{role} {name}</span> ha ottenuto una vittoria in solitaria!",
+    "strangely": "Stranamente, non muore nessuno...",
+    "sun_rise_safe": "🌞 Sorge il sole e nessuno è stato ucciso.",
+    "tie_deadlock": "Parità irrisolvibile. Nessuno è stato linciato.",
+    "tie_restart": "⚖️ Voto in parità! Discutete di nuovo.",
+    "trial_started": "⛓️ <strong>{target}</strong> è sotto processo!",
+    "village_poll": "📊 <strong>Sondaggio del villaggio:</strong> <em>{prompt}</em> <span style='color: #ff5252'><strong>{target}</strong></span>",
+    "win_solo": "Il vincitore solitario {role} {name} ha raggiunto il suo obiettivo!",
+    "win_villagers": "Tutti i lupi mannari sono stati eliminati.",
+    "win_werewolves": "I lupi mannari hanno conquistato il villaggio.",
+    "wolf_lone": "Sei l’unico lupo mannaro 🐺",
+    "wolf_team": "Sei un lupo mannaro 🐺 I tuoi compagni sono: <strong>{mates}</strong>."
+  },
+  "roles": {
+    "Magic_User": {
+      "name": "Utilizzatore di magia"
+    },
+    "Villager": {
+      "name": "Abitante del villaggio",
+      "short": "Trova i lupi mannari e vota per eliminarli.",
+      "long": "Non hai abilità notturne speciali. La tua forza sta nel voto e nelle capacità deduttive. Ascolta gli altri, individua le incongruenze e lincia le bestie.",
+      "night": {
+        "prompt": "{prompt}",
+        "button": "Seleziona",
+        "feedback": "Hai fatto una scelta interessante scegliendo {target}. Ora sogni delle deliziose pupusas mentre le creature della notte si agitano..."
+      }
+    },
+    "Werewolf": {
+      "name": "Lupo mannaro",
+      "short": "Uccidi gli abitanti del villaggio di notte. Non farti scoprire.",
+      "long": "Fai parte del branco. Ogni notte ti svegli con gli altri lupi mannari e dovete decidere all’unanimità (o con almeno l’80% dei voti) chi uccidere. Di giorno devi collaborare con gli altri lupi continuando a fingerti un abitante innocente per non farti scoprire.",
+      "night": {
+        "prompt": "Lupo mannaro, chi vuoi divorare?",
+        "button": "Uccidi",
+        "feedback": "Hai fame di {target}."
+      }
+    },
+    "Seer": {
+      "name": "Veggente",
+      "short": "Scopri il ruolo di un giocatore di notte! (Lupo mannaro?)",
+      "long": "Sei l'investigatore più potente del villaggio. Ogni notte, scegli un giocatore per rivelare la sua fazione (lupi mannari o abitanti del villaggio). Nota che il mostro appare come un lupo mannaro.",
+      "night": {
+        "prompt": "Veggente, di chi vuoi scoprire il ruolo?",
+        "button": "Indaga",
+        "feedback": "Hai scoperto il ruolo di {target}."
+      }
+    },
+    "Alpha_Werewolf": {
+      "name": "Lupo mannaro alfa",
+      "short": "Vince da solo se è l'ultimo sopravvissuto.",
+      "long": "Tu sei il leader dei lupi mannari. Voti con il branco per uccidere la notte. Tuttavia, il tuo obiettivo finale è governare da solo. Vittoria in solitario se sei l'unico lupo mannaro vivo con al massimo un non mostro ancora vivo.",
+      "night": {
+        "prompt": "Lupo mannaro, chi vuoi divorare?",
+        "button": "Uccidi",
+        "feedback": "Hai fame di {target}."
+      }
+    },
+    "Bodyguard": {
+      "name": "Guardia del corpo",
+      "short": "Scegli un giocatore da proteggere dai lupi mannari.",
+      "long": "Ogni notte puoi scegliere un giocatore da proteggere. Se i lupi mannari lo attaccano, la tua protezione lo salverà e nessuno morirà. Non puoi proteggere la stessa persona per due notti di seguito.",
+      "night": {
+        "prompt": "Guardia del corpo, chi vuoi proteggere?",
+        "button": "Proteggi",
+        "feedback": "Ordine di protezione inviato per {target}."
+      }
+    },
+    "Cupid": {
+      "name": "Cupido",
+      "short": "Unisci due giocatori in un amore fatale.",
+      "long": "La prima notte scegli due giocatori che diventeranno innamorati. Scopriranno il nome del proprio partner e i loro destini saranno legati: se uno muore di notte o per linciaggio, l’altro morirà subito di crepacuore.",
+      "night": {
+        "prompt": "Seleziona gli amanti:",
+        "description": "I giocatori selezionati sono appassionatamente innamorati. Se uno muore, l'altro muore di dolore.",
+        "button": "Scocca la freccia",
+        "feedback": "L'amore è nell'aria... {target} e {target2}."
+      }
+    },
+    "Demented_Villager": {
+      "name": "Abitante del villaggio demente",
+      "short": "Vince da solo se è l'ultimo sopravvissuto.",
+      "long": "Non hai poteri speciali e per la Veggente appari come un abitante del villaggio. Tuttavia, ChatGPT ti ha convinto a uccidere tutti per VINCERE. Non sarai l’ultimo a sopravvivere se restano un Mostro, una Trappola dolce, un Cacciatore, un Serial killer o un Figlio selvaggio.",
+      "night": {
+        "prompt": "{prompt}",
+        "button": "Seleziona",
+        "feedback": "Hai fatto una scelta interessante nel designare {target}."
+      }
+    },
+    "Fool": {
+      "name": "Matto",
+      "short": "Tenta di essere linciato dal villaggio.",
+      "long": "Sei un agente neutrale del caos. Non fai parte né degli abitanti del villaggio né dei lupi mannari. Vinci se riesci a convincere il villaggio a linciarti.",
+      "night": {
+        "prompt": "{prompt}",
+        "button": "Seleziona",
+        "feedback": "Hai fatto una scelta interessante nel designare {target}."
+      }
+    },
+    "Honeypot": {
+      "name": "Trappola dolce",
+      "short": "Un ruolo-trappola: se viene ucciso, muore anche chi lo ha ucciso.",
+      "long": "Sei un abitante del villaggio, ma è pericoloso attaccarti. Se vieni ucciso dai lupi mannari o dalla folla durante un linciaggio, anche loro pagheranno con la vita.",
+      "night": {
+        "prompt": "{prompt}",
+        "button": "Seleziona",
+        "feedback": "Hai fatto una scelta interessante nel designare {target}."
+      }
+    },
+    "Hunter": {
+      "name": "Cacciatore",
+      "short": "Può abbattere un giocatore con il suo ultimo respiro.",
+      "long": "Durante la notte, puoi designare qualcuno da eliminare quando muori.",
+      "night": {
+        "prompt": "Cacciatore: chi vuoi colpire SE morirai?",
+        "button": "Mira",
+        "feedback": "Stai mirando a {target} (il colpo partirà solo se morirai)."
+      }
+    },
+    "Backlash_Werewolf": {
+      "name": "Lupo mannaro vendicativo",
+      "short": "Può abbattere un altro giocatore con il suo ultimo respiro.",
+      "long": "Sei un lupo mannaro con riflessi mortali. Puoi scegliere un giocatore di notte per vendicarsi quando muori.",
+      "night": {
+        "prompt": "Azioni del lupo mannaro vendicativo",
+        "description": "1. Vota per l’uccisione notturna (azione del branco)<br>2. Scegli un bersaglio per la vendetta (morirà se morirai)",
+        "button": "Conferma le scelte",
+        "feedback": "Hai votato per uccidere {target} e hai designato {target2} per ritorsione."
+      }
+    },
+    "Lawyer": {
+      "name": "Avvocato",
+      "short": "Sceglie un cliente per renderlo inattaccabile durante il linciaggio del giorno successivo.",
+      "long": "Difendi gli accusati. Di notte scegli un giocatore come cliente. Se viene processato per il linciaggio, il tentativo fallirà e sopravvivrà.",
+      "night": {
+        "prompt": "Avvocato, chi difenderai in questo tribunale da burla?",
+        "button": "Difendi",
+        "feedback": "Stai preparando una difesa per {target}."
+      }
+    },
+    "Martyr": {
+      "name": "Martire",
+      "short": "Offre una seconda vita a un giocatore dopo la sua morte.",
+      "long": "Di notte, puoi scegliere un giocatore che riceverà la tua forza vitale al momento della tua morte.",
+      "night": {
+        "prompt": "Martire, a chi donerai una seconda vita quando morirai?",
+        "button": "Benedici",
+        "feedback": "Stai vegliando su {target}."
+      }
+    },
+    "Mayor": {
+      "name": "Sindaco",
+      "short": "Il suo voto può risolvere una parità durante le accuse.",
+      "long": "Sei il leader del villaggio. Grazie alla tua influenza politica, il tuo voto risolve le parità durante le accuse diurne. Puoi indicare segretamente il tuo successore, che potrà nominarne uno a sua volta solo se il suo ruolo non prevede azioni notturne, come quello di un abitante del villaggio o del Mostro.",
+      "night": {
+        "prompt": "Sindaco, chi sarà il prossimo sindaco?",
+        "button": "Eleggi",
+        "feedback": "La politica è fantastica, vero {target} ;)"
+      }
+    },
+    "Monster": {
+      "name": "Mostro",
+      "short": "Vince in solitaria se è l’ultimo sopravvissuto. Senza fazione.",
+      "long": "Sei una creatura soprannaturale. Non fai parte né della fazione degli abitanti del villaggio né di quella dei lupi mannari: giochi per conto tuo. Sei immune agli attacchi dei lupi e appari come un lupo mannaro. Vinci in solitaria se sei vivo e resta al massimo un lupo mannaro in vita.",
+      "night": {
+        "prompt": "{prompt}",
+        "button": "Seleziona",
+        "feedback": "Hai fatto una scelta interessante nel designare {target}."
+      }
+    },
+    "Prostitute": {
+      "name": "Prostituta",
+      "short": "Visita un giocatore di notte e blocca le sue azioni notturne.",
+      "long": "Ogni notte puoi far visita a un altro giocatore, annullandone segretamente l’azione notturna. Se tu o il giocatore visitato venite uccisi, morirete entrambi. Visita la maggior parte dei giocatori per vincere in solitaria!",
+      "night": {
+        "prompt": "Prostituta, chi vuoi visitare stanotte?",
+        "button": "Fai visita",
+        "feedback": "Visita a {target}."
+      }
+    },
+    "Random_Seer": {
+      "name": "Veggente casuale",
+      "short": "Ha un tratto segreto: lucida, paranoica, ingenua o folle.",
+      "long": "Ha il 25% di probabilità di essere lucida (normale), paranoica (vede lupi mannari ovunque), ingenua (vede solo abitanti del villaggio) o folle (vede il ruolo opposto). Da usare insieme a una Veggente normale. Il suo stato mentale è un tratto segreto.",
+      "night": {
+        "prompt": "Chiaroveggente, quale ruolo desideri scrutare?",
+        "button": "Indaga",
+        "feedback": "Hai scoperto il ruolo di {target}."
+      }
+    },
+    "Revealer": {
+      "name": "Smascheratore",
+      "short": "Smaschera un ruolo: se è un lupo, muore; se è un abitante del villaggio, muori tu.",
+      "long": "Hai un potere rischioso: scegli un giocatore da smascherare. Se è un lupo mannaro, viene smascherato e ucciso all’istante. Se è un abitante del villaggio, muori dalla vergogna per aver accusato un innocente.",
+      "night": {
+        "prompt": "Smascheratore: rivela un lupo. Se sbagli, muori💀",
+        "button": "Smaschera",
+        "feedback": "Hai rivelato {target}."
+      }
+    },
+    "Serial_Killer": {
+      "name": "Serial killer",
+      "short": "Uccidi una persona ogni notte. Vince se è l'ultimo sopravvissuto.",
+      "long": "Sei una fazione indipendente: non vinci né con gli abitanti del villaggio né con i lupi mannari. Ogni notte scegli una vittima da mutilare. La Guardia del corpo non può fermare le tue uccisioni. Puoi vincere in solitaria solo se resta al massimo un altro essere umano in vita.",
+      "night": {
+        "prompt": "Serial killer, chi sarà la tua prossima vittima?",
+        "button": "Uccidi",
+        "feedback": "🪚 Hai preparato i tuoi strumenti per {target}."
+      }
+    },
+    "Sorcerer": {
+      "name": "Stregone",
+      "short": "Fazione dei lupi mannari. Cerca gli altri ruoli magici.",
+      "long": "Fai parte della fazione dei lupi mannari, ma non ti svegli con loro per uccidere. Indaghi invece sui giocatori per trovare la Veggente o altri utilizzatori di magia, come la Strega e lo Smascheratore.",
+      "night": {
+        "prompt": "Stregone, trova la Veggente o la Strega!",
+        "button": "Esamina",
+        "feedback": "Hai scrutato il vuoto e scoperto che ruolo ha {target}."
+      }
+    },
+    "Tough_Villager": {
+      "name": "Abitante del villaggio resistente",
+      "short": "Abitante del villaggio che può sopravvivere a un attacco mortale.",
+      "long": "Non hai poteri attivi, ma indossi un'armatura. La prima volta che subisci un attacco mortale, sopravvivrai misteriosamente. Morirai veramente solo al secondo attacco.",
+      "night": {
+        "prompt": "{prompt}",
+        "button": "Seleziona",
+        "feedback": "Hai fatto una scelta interessante nel designare {target}."
+      }
+    },
+    "Tough_Werewolf": {
+      "name": "Lupo mannaro resistente",
+      "short": "Sopravvive al primo tentativo di ucciderlo.",
+      "long": "Vai a caccia con il branco. Se un cacciatore ti spara, una strega ti avvelena, il villaggio ti lincia o un serial killer ti attacca, sopravviverai al primo colpo.",
+      "night": {
+        "prompt": "Lupo mannaro, chi vuoi divorare?",
+        "button": "Uccidi",
+        "feedback": "Hai fame di {target}."
+      }
+    },
+    "Wild_Child": {
+      "name": "Figlio selvaggio",
+      "short": "Scegli un modello. Se il modello muore, il bambino diventa un lupo mannaro.",
+      "long": "La prima notte scegli un altro giocatore come tuo modello. Finché resta in vita e si prende cura di te, rimani umano. Se muore, diventi un lupo mannaro e ti unisci al branco.",
+      "night": {
+        "prompt": "Figlio selvaggio, scegli il tuo modello:",
+        "button": "Scegli",
+        "feedback": "Il tuo modello è {target}."
+      }
+    },
+    "Witch": {
+      "name": "Strega",
+      "short": "Ha due pozioni: una per uccidere, una per curare.",
+      "long": "Ti svegli prima dei lupi mannari. Puoi usare la tua pozione curativa per salvare la vittima se indovini, o la tua pozione velenosa per eliminare un altro giocatore a tua scelta. Puoi usare ciascuna pozione solo una volta per partita.",
+      "night": {
+        "prompt": "Strega, chi vuoi far bere una pozione?",
+        "button": "Somministra pozione",
+        "feedback": "{target} ha bevuto {potion}.",
+        "potion_heal": "Pozione curativa",
+        "potion_poison": "Pozione avvelenata",
+        "potion_none": "Non fare nulla"
+      }
+    }
+  }
+}
