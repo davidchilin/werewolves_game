@@ -1,0 +1,1 @@
+Server multigiocatore per il gioco di società Lupus in Fabula. Gioca nel browser tramite Wi-Fi.
